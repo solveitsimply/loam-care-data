@@ -1,0 +1,76 @@
+[
+  {
+    "id": "canna-generalis",
+    "latinName": "Canna × generalis",
+    "commonNames": [
+      "Canna lily",
+      "Canna"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "One of the few flowering plants that loves it wet: give it full sun and generous water, even at a pond's edge, and it throws up bold tropical foliage and bright blooms. Cut spent flower stalks to keep new ones coming.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "carex-oshimensis-evergold",
+    "latinName": "Carex oshimensis 'Evergold'",
+    "commonNames": [
+      "Japanese sedge",
+      "Evergold sedge",
+      "Variegated Japanese sedge"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A soft, arching sedge with cream-striped blades for a shadier corner; it likes soil that stays lightly moist and never bakes dry. Comb out the old blades by hand in spring rather than shearing it.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "colocasia-esculenta",
+    "latinName": "Colocasia esculenta",
+    "commonNames": [
+      "Taro",
+      "Elephant ear",
+      "Dasheen"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 48,
+    "bandHighPct": 50,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "The raw leaves and corms contain calcium oxalates and are eaten only after thorough cooking — best sited away from where children and pets browse.",
+    "careNotes": "A lush pondside plant that loves heat, sun, and constantly wet soil — one of the few here you can stand in a saucer of water. Grow it from tubers in spring; the leaves die back if winters turn cold and return once it warms.",
+    "inatTaxonId": 122835,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  }
+]

@@ -1,0 +1,1417 @@
+[
+  {
+    "id": "achillea-millefolium",
+    "latinName": "Achillea millefolium",
+    "commonNames": [
+      "Yarrow",
+      "Common yarrow",
+      "Milfoil"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "The foliage can irritate sensitive skin for some people, so a pair of gloves helps when cutting it back.",
+    "careNotes": "About as tough as a flowering perennial gets: full sun, sharp drainage and only occasional water once established. Cut it back after the flat flower heads fade to tidy the clump and often prompt a rebloom.",
+    "inatTaxonId": 1105043,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "agapanthus-praecox",
+    "latinName": "Agapanthus praecox",
+    "commonNames": [
+      "Lily of the Nile",
+      "Agapanthus",
+      "African lily"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 20,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "The sap can irritate skin, so a light pair of gloves helps when dividing clumps, and it is best kept from pets that like to chew the roots.",
+    "careNotes": "Give it full sun and let the soil dry down between good soaks; established clumps sail through a dry spell. Cut the spent flower stalks after bloom to keep things tidy.",
+    "inatTaxonId": 199324,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "anigozanthos-flavidus",
+    "latinName": "Anigozanthos flavidus",
+    "commonNames": [
+      "Kangaroo paw",
+      "Tall kangaroo paw"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Loves full sun and sharp drainage: water once the soil has dried well and go easy over winter, when soggy roots are the main risk. Removing tired flower stems at the base keeps new spikes coming.",
+    "inatTaxonId": 123203,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "arctostaphylos-densiflora-howard-mcminn",
+    "latinName": "Arctostaphylos densiflora 'Howard McMinn'",
+    "commonNames": [
+      "Howard McMinn manzanita",
+      "Manzanita",
+      "Vine Hill manzanita"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Smooth mahogany bark and urn-shaped winter flowers on one of the most forgiving manzanitas; it wants full sun to light shade and excellent drainage. Water occasionally through the first summer to establish it, then keep it on the dry side.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "artemisia-powis-castle",
+    "latinName": "Artemisia 'Powis Castle'",
+    "commonNames": [
+      "Powis Castle artemisia",
+      "Wormwood",
+      "Powis Castle wormwood"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Grown for its filigree of silver foliage rather than flowers, it wants full sun and a dry, well-drained spot. Cut it back in early spring, but never into bare old wood, to keep the mound soft and full.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "buxus-sempervirens",
+    "latinName": "Buxus sempervirens",
+    "commonNames": [
+      "Boxwood",
+      "Common box",
+      "English box"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 20,
+    "bandHighPct": 25,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "All parts are toxic if eaten — best kept away from pets and children who might chew the leaves.",
+    "careNotes": "The classic clipped hedge and topiary shrub — slow, dense, and tolerant of shade, wanting steady moderate water, good drainage, and a light shear in late spring. It sulks if left to bake dry or sit wet.",
+    "inatTaxonId": 133397,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "callistemon-citrinus",
+    "latinName": "Callistemon citrinus",
+    "commonNames": [
+      "Crimson bottlebrush",
+      "Lemon bottlebrush",
+      "Bottlebrush"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "The bright bottlebrush spikes draw hummingbirds all season; it takes full sun and, once established, ordinary watering with easy drought tolerance. Prune lightly just behind the spent flowers to keep it bushy.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "campsis-radicans",
+    "latinName": "Campsis radicans",
+    "commonNames": [
+      "Trumpet vine",
+      "Trumpet creeper",
+      "Cow-itch vine"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "Contact with the leaves or sap can leave some skin red and itchy, so gloves are worth it when you prune.",
+    "careNotes": "A vigorous, sun-loving climber that needs only occasional water once established: give it a sturdy support and room to roam. Prune hard in late winter to keep its enthusiasm in check.",
+    "inatTaxonId": 75995,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "ceanothus-thyrsiflorus",
+    "latinName": "Ceanothus thyrsiflorus",
+    "commonNames": [
+      "California lilac",
+      "Blueblossom",
+      "Blue blossom"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Clouds of blue spring flowers on a fast, tough California native that resents summer water once its roots are down. It dislikes hard pruning into old wood, so give it room to reach full size.",
+    "inatTaxonId": 56617,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "chamaerops-humilis",
+    "latinName": "Chamaerops humilis",
+    "commonNames": [
+      "Mediterranean fan palm",
+      "European fan palm",
+      "Dwarf fan palm"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "The leaf stalks are edged with sharp spines — gloves are worth it when you trim.",
+    "careNotes": "The toughest, most drought-tolerant of palms once established, wanting deep but occasional water and sharp drainage. It is slow and clumping, so it needs very little fuss.",
+    "inatTaxonId": 132759,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "cistus-purpureus",
+    "latinName": "Cistus × purpureus",
+    "commonNames": [
+      "Orchid rockrose",
+      "Rockrose",
+      "Purple rockrose"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A true dry-garden shrub for full sun, lean soil, and almost no summer water once its roots take hold. Each papery flower lasts only a day, but a settled plant keeps opening fresh ones through late spring.",
+    "inatTaxonId": 415892,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "coprosma-repens",
+    "latinName": "Coprosma repens",
+    "commonNames": [
+      "Mirror plant",
+      "Mirror bush",
+      "Looking-glass plant",
+      "Shiny-leaf"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Grown for intensely glossy, often variegated leaves that look freshly polished; the brightest colour comes with strong light and it takes coastal conditions in stride. Water moderately and shear to shape whenever it strays.",
+    "inatTaxonId": 76435,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "cordyline-australis",
+    "latinName": "Cordyline australis",
+    "commonNames": [
+      "Cordyline",
+      "Cabbage tree",
+      "Grass palm"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 20,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "An upright fountain of sword-shaped leaves, often in burgundy or pink-striped forms; happy in sun to light shade and drought-tolerant once established, with the odd deep soak through summer. Remove tatty lower leaves to keep it neat.",
+    "inatTaxonId": 50191,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "coreopsis-grandiflora",
+    "latinName": "Coreopsis grandiflora",
+    "commonNames": [
+      "Tickseed",
+      "Coreopsis"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Give it full sun and let the soil dry between waterings; it rewards deadheading with a long succession of daisy flowers. Easygoing and drought-tolerant once its roots take hold.",
+    "inatTaxonId": 128825,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "cycas-revoluta",
+    "latinName": "Cycas revoluta",
+    "commonNames": [
+      "Sago palm",
+      "King sago",
+      "Japanese sago palm"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 16,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "All parts are toxic if eaten, and the seeds most of all — best sited out of reach of pets and children, and wash your hands after handling.",
+    "careNotes": "A slow, sculptural cycad rather than a true palm — let it dry between waterings and give it sharp drainage, since it rots in soggy soil. It stores water in its trunk and takes drought in stride.",
+    "inatTaxonId": 129783,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "dodonaea-viscosa-purpurea",
+    "latinName": "Dodonaea viscosa 'Purpurea'",
+    "commonNames": [
+      "Purple hopseed bush",
+      "Hopseed bush",
+      "Hop bush"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A fast, willowy screen whose bronze-purple foliage deepens in full sun and cool weather; it shrugs off heat, wind, and drought once established. Water to settle it in, then only now and then, and prune to lift it into a small tree or hold it as a hedge.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "dymondia-margaretae",
+    "latinName": "Dymondia margaretae",
+    "commonNames": [
+      "Silver carpet",
+      "Dymondia"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 16,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A tough, ground-hugging mat of silver-backed leaves that takes light foot traffic between pavers; slow to fill in, then very drought-tolerant, wanting only the occasional deep watering and sharp drainage.",
+    "inatTaxonId": 584316,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "escallonia-rubra",
+    "latinName": "Escallonia rubra",
+    "commonNames": [
+      "Red escallonia",
+      "Escallonia"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 20,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Glossy foliage and small tubular flowers that bees love, on a coastal-tough shrub that handles wind and salt. It likes sun and regular, moderate water — a touch more than the driest Mediterranean shrubs — and shears neatly into a hedge.",
+    "inatTaxonId": 162726,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "festuca-glauca",
+    "latinName": "Festuca glauca",
+    "commonNames": [
+      "Blue fescue",
+      "Blue fescue grass",
+      "Elijah blue fescue"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 16,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A tidy blue-grey tuft for edging and gravel gardens; it stays bluest kept on the dry side in full sun with sharp drainage. Divide it every few years as the middle tires out.",
+    "inatTaxonId": 431011,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "gaillardia-grandiflora",
+    "latinName": "Gaillardia × grandiflora",
+    "commonNames": [
+      "Blanket flower",
+      "Gaillardia"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Thrives on heat, full sun and lean, well-drained soil: water only when it has dried out, as it resents wet feet. Deadheading keeps the fiery blooms coming through summer.",
+    "inatTaxonId": 1291097,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "gazania-rigens",
+    "latinName": "Gazania rigens",
+    "commonNames": [
+      "Gazania",
+      "Treasure flower"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A low, sun-loving carpet of bright daisies that open with the sun; it thrives on heat, lean soil, and little water once established. Soggy ground is the main thing it resents.",
+    "inatTaxonId": 884843,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "grevillea-noellii",
+    "latinName": "Grevillea 'Noellii'",
+    "commonNames": [
+      "Noell grevillea",
+      "Spider flower"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "Some people find the foliage and flowers irritate the skin — handy to wear gloves when pruning.",
+    "careNotes": "Clusters of pink-and-white spidery flowers over fine evergreen foliage, on a shrub that wants full sun and sharp drainage. Skip the phosphorus-rich fertiliser it dislikes, and let the soil dry between waterings.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "helichrysum-italicum",
+    "latinName": "Helichrysum italicum",
+    "commonNames": [
+      "Curry plant",
+      "Italian strawflower",
+      "Curry bush"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A silvery, curry-scented Mediterranean sub-shrub that wants full sun, sharp drainage, and very little water once established. Use a sprig to scent a dish as it cooks and lift it out before serving, and trim after flowering to keep its shape.",
+    "inatTaxonId": 1504192,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "hemerocallis-hybrids",
+    "latinName": "Hemerocallis hybrids",
+    "commonNames": [
+      "Daylily",
+      "Hemerocallis"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 20,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "Best kept out of reach of cats, which are especially sensitive to daylilies.",
+    "careNotes": "Remarkably adaptable: full sun and a deep drink when the soil dries give the best flush of blooms, though established plants tolerate dry spells well. Snap off spent blooms and cut back tired foliage to keep clumps fresh.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "lantana-camara",
+    "latinName": "Lantana camara",
+    "commonNames": [
+      "Lantana",
+      "Shrub verbena",
+      "Common lantana"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "The unripe green berries and the foliage can cause upset if eaten — a plant to site away from where children and pets browse.",
+    "careNotes": "Heat and full sun bring endless flower clusters that shift colour as they age, and it barely notices drought once settled. Water a young plant to establish it, then let it dry between drinks — too much water gives leaves at the expense of bloom.",
+    "inatTaxonId": 50333,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "laurus-nobilis",
+    "latinName": "Laurus nobilis",
+    "commonNames": [
+      "Bay laurel",
+      "Bay tree",
+      "Sweet bay",
+      "Bay leaf"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "The stiff, leathery leaves flavour a dish as it cooks and are lifted out before serving rather than eaten whole.",
+    "careNotes": "A slow, evergreen Mediterranean shrub that takes full sun to light shade and well-drained soil; water containers through summer and let established plants dry between drinks. It clips neatly and is happy in a large pot for years.",
+    "inatTaxonId": 54759,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "leptospermum-scoparium",
+    "latinName": "Leptospermum scoparium",
+    "commonNames": [
+      "New Zealand tea tree",
+      "Manuka",
+      "Tea tree"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Fine needle-like leaves and a haze of small flowers on a shrub that likes sun and steady, moderate moisture more than true drought. Give it slightly acidic, well-drained soil, and don't let a potted one dry out to the bone.",
+    "inatTaxonId": 54699,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "ligustrum-japonicum",
+    "latinName": "Ligustrum japonicum",
+    "commonNames": [
+      "Japanese privet",
+      "Wax-leaf privet",
+      "Wax privet"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 20,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "The leaves and berries can cause a stomach upset if eaten — best sited away from where children and pets browse.",
+    "careNotes": "A glossy, fast-growing evergreen for hedging and screening; it tolerates sun or part shade and most soils, asking for moderate water and a shear or two a year to stay dense.",
+    "inatTaxonId": 77739,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "lonicera-sempervirens",
+    "latinName": "Lonicera sempervirens",
+    "commonNames": [
+      "Coral honeysuckle",
+      "Trumpet honeysuckle",
+      "Honeysuckle"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 20,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "The berries are best not eaten, which is worth knowing around inquisitive children.",
+    "careNotes": "Give it full sun to light shade and water when the top of the soil dries; it twines happily up a trellis and flowers for hummingbirds. Less rampant than its Japanese cousin, so it needs only light tidying.",
+    "inatTaxonId": 119809,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "miscanthus-sinensis",
+    "latinName": "Miscanthus sinensis",
+    "commonNames": [
+      "Maiden grass",
+      "Chinese silver grass",
+      "Japanese silver grass"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 20,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A big, graceful clumping grass topped with silvery autumn plumes; give it full sun and room, water it through its first season, then only in long dry spells. Cut it to the ground in late winter.",
+    "inatTaxonId": 165474,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "muhlenbergia-capillaris",
+    "latinName": "Muhlenbergia capillaris",
+    "commonNames": [
+      "Pink muhly grass",
+      "Hairawn muhly",
+      "Gulf muhly"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 24,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A fine-textured grass that throws up a haze of pink plumes in autumn; it wants full sun and good drainage and is drought-tolerant once established. Cut it back in late winter to make way for fresh growth.",
+    "inatTaxonId": 165543,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "myoporum-parvifolium",
+    "latinName": "Myoporum parvifolium",
+    "commonNames": [
+      "Trailing myoporum",
+      "Creeping boobialla",
+      "Prostrate myoporum"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 24,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A fast, flat evergreen groundcover that knits together to shade out weeds and needs little once established. Full sun and good drainage suit it, with an occasional deep soak through summer.",
+    "inatTaxonId": 349227,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "nandina-domestica",
+    "latinName": "Nandina domestica",
+    "commonNames": [
+      "Heavenly bamboo",
+      "Sacred bamboo",
+      "Nandina"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 20,
+    "bandHighPct": 25,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "The bright red berries can be harmful to birds and pets if eaten in quantity — worth removing them, or siting the shrub away from where animals forage.",
+    "careNotes": "Relaxed about sun or shade and about water once established, though it colours best with some sun. Thin the oldest canes at the base each year rather than shearing the top, to keep the airy, layered look.",
+    "inatTaxonId": 127010,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "nerium-oleander",
+    "latinName": "Nerium oleander",
+    "commonNames": [
+      "Oleander",
+      "Rose bay",
+      "Rose laurel"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "All parts are toxic if eaten, so site it away from where children and pets browse, and wash your hands after pruning.",
+    "careNotes": "One of the toughest shrubs for hot, dry spots: full sun and infrequent deep watering suit it, and it shrugs off drought once established. Prune after flowering to shape it.",
+    "inatTaxonId": 47563,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "oenothera-lindheimeri",
+    "latinName": "Oenothera lindheimeri",
+    "commonNames": [
+      "Gaura",
+      "Wandflower",
+      "Whirling butterflies",
+      "Beeblossom"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Wonderfully undemanding: full sun and the occasional deep drink are all it asks, and it flowers for months on airy wands. A light shear mid-season keeps it from flopping.",
+    "inatTaxonId": 590726,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "pennisetum-setaceum-rubrum",
+    "latinName": "Pennisetum setaceum 'Rubrum'",
+    "commonNames": [
+      "Purple fountain grass",
+      "Red fountain grass",
+      "Fountain grass"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 24,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Burgundy blades and soft, fuzzy plumes all summer; it loves heat and full sun and is drought-tolerant once established. It is tender to frost, so it is often replanted each year where winters turn cold.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "penstemon-heterophyllus",
+    "latinName": "Penstemon heterophyllus",
+    "commonNames": [
+      "Foothill penstemon",
+      "Beardtongue",
+      "Blue penstemon"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A California native that thrives on sun and excellent drainage: water sparingly once established, as it dislikes summer overwatering. Shear lightly after the first flush for a second round of blue spikes.",
+    "inatTaxonId": 51861,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "phlomis-fruticosa",
+    "latinName": "Phlomis fruticosa",
+    "commonNames": [
+      "Jerusalem sage",
+      "Shrubby Jerusalem sage"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Whorls of butter-yellow flowers stack up the stems above felted grey-green leaves; it wants full sun and only occasional deep watering. Cut it back after flowering so it doesn't go woody and open in the middle.",
+    "inatTaxonId": 135327,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "phormium-tenax",
+    "latinName": "Phormium tenax",
+    "commonNames": [
+      "New Zealand flax",
+      "Harakeke",
+      "New Zealand hemp"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 20,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A bold, strappy accent in bronze, green, or striped forms; it is adaptable and drought-tolerant once established, though a little regular water keeps the fans full and lush. Give it space to reach its mature size.",
+    "inatTaxonId": 51754,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "pittosporum-tobira",
+    "latinName": "Pittosporum tobira",
+    "commonNames": [
+      "Japanese mock orange",
+      "Japanese pittosporum",
+      "Tobira",
+      "Japanese cheesewood"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Glossy leaves in neat whorls and creamy spring flowers that smell of orange blossom; it takes sun or part shade and moderate water. It's very forgiving of shearing, which makes it a dependable low hedge.",
+    "inatTaxonId": 78592,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "podocarpus-macrophyllus",
+    "latinName": "Podocarpus macrophyllus",
+    "commonNames": [
+      "Yew pine",
+      "Buddhist pine",
+      "Yew plum pine"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 20,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A dense, fine-needled evergreen that clips neatly into hedges and screens; it takes sun or part shade, wants moderate water and good drainage, and grows slowly enough to need little pruning.",
+    "inatTaxonId": 135329,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "rhaphiolepis-indica",
+    "latinName": "Rhaphiolepis indica",
+    "commonNames": [
+      "Indian hawthorn",
+      "India hawthorn"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 20,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A neat, rounded evergreen with pink or white spring flowers that takes sun to light shade and moderate water. Give it room and good airflow and it looks after itself; crowded, overhead-watered plants can pick up leaf spot.",
+    "inatTaxonId": 179305,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "romneya-coulteri",
+    "latinName": "Romneya coulteri",
+    "commonNames": [
+      "Matilija poppy",
+      "Fried-egg plant",
+      "California tree poppy"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Wants full sun and superb drainage; once settled it is very drought-tolerant and actually resents summer water, so hold back. It can be slow to establish and then spreads freely, which is part of its charm.",
+    "inatTaxonId": 61946,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "salvia-apiana",
+    "latinName": "Salvia apiana",
+    "commonNames": [
+      "White sage",
+      "Bee sage",
+      "Sacred sage"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Ghostly white, resinous foliage on a true dry-country native that wants blazing sun, lean soil, and a sharply drained root run. Water only to get it established — it resents summer irrigation and rich soil far more than it minds drought.",
+    "inatTaxonId": 64134,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "salvia-clevelandii",
+    "latinName": "Salvia clevelandii",
+    "commonNames": [
+      "Cleveland sage",
+      "Blue sage",
+      "Fragrant sage",
+      "California blue sage"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Intensely aromatic foliage and tiered whorls of blue flowers on a dry-garden native that wants full sun and very little summer water once established. Sharp drainage is the key — it's more likely to rot from kindness than to mind a dry spell.",
+    "inatTaxonId": 78966,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "salvia-leucantha",
+    "latinName": "Salvia leucantha",
+    "commonNames": [
+      "Mexican bush sage",
+      "Velvet sage"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Arching wands of velvety purple-and-white flowers from late summer into fall, adored by hummingbirds; it takes full sun and moderate water. Cut the whole clump to the ground in late winter and it returns fuller each year.",
+    "inatTaxonId": 120488,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "salvia-microphylla-hot-lips",
+    "latinName": "Salvia microphylla 'Hot Lips'",
+    "commonNames": [
+      "Hot Lips sage",
+      "Baby sage",
+      "Hot Lips"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "The little red-and-white flowers open all season and shift with the weather — cooler spells bring more white, heat brings more red. Give it full sun and moderate water, and shear lightly through the year to keep the bloom coming.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "santolina-chamaecyparissus",
+    "latinName": "Santolina chamaecyparissus",
+    "commonNames": [
+      "Cotton lavender",
+      "Grey santolina"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A tidy silver mound for hot, dry edges — it wants sun, poor soil, and a dry root run, and sulks in anything rich or damp. A hard shear in spring keeps the foliage fresh and the shape compact.",
+    "inatTaxonId": 1504284,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "satureja-montana",
+    "latinName": "Satureja montana",
+    "commonNames": [
+      "Winter savory",
+      "Savory"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A low, woody Mediterranean herb that wants full sun, gritty drainage, and only occasional water once settled in. A light trim in spring keeps it from going leggy and woody.",
+    "inatTaxonId": 168442,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "syagrus-romanzoffiana",
+    "latinName": "Syagrus romanzoffiana",
+    "commonNames": [
+      "Queen palm",
+      "Cocos palm"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 20,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A fast, feathery palm that appreciates deep, regular water and a feed through the warm months to keep its fronds green, then grows fairly drought-tolerant once its roots are down. Give it room, as it gets tall quickly.",
+    "inatTaxonId": 79291,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "teucrium-fruticans",
+    "latinName": "Teucrium fruticans",
+    "commonNames": [
+      "Bush germander",
+      "Tree germander",
+      "Shrubby germander"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Silvery leaves and soft blue flowers on a shrub that thrives on a bit of neglect — full sun and sharp drainage suit it best. Water deeply but seldom, and shear after bloom to keep it dense.",
+    "inatTaxonId": 181666,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "thymus-serpyllum",
+    "latinName": "Thymus serpyllum",
+    "commonNames": [
+      "Creeping thyme",
+      "Wild thyme",
+      "Mother of thyme"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A fragrant, low mat that spills between stepping stones and takes light footsteps; give it full sun and sharp drainage and let it dry between waterings. Rich, wet soil is what it likes least.",
+    "inatTaxonId": 322051,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "tulbaghia-violacea",
+    "latinName": "Tulbaghia violacea",
+    "commonNames": [
+      "Society garlic",
+      "Pink agapanthus",
+      "Wild garlic"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Undemanding in full sun: water when the soil dries and it flowers on and off much of the year. The garlicky scent of the leaves tends to keep browsing pests at a distance.",
+    "inatTaxonId": 179304,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "verbena-bonariensis",
+    "latinName": "Verbena bonariensis",
+    "commonNames": [
+      "Tall verbena",
+      "Purpletop vervain",
+      "Verbena"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Give it full sun and let the soil dry between drinks; its tall, see-through stems bloom for months and draw in butterflies. It self-sows gently, so pull any strays you don't want.",
+    "inatTaxonId": 79487,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "washingtonia-robusta",
+    "latinName": "Washingtonia robusta",
+    "commonNames": [
+      "Mexican fan palm",
+      "Washington palm",
+      "Skyduster"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "The leaf bases carry hooked teeth along their edges — wear gloves when handling the fronds.",
+    "careNotes": "A tall, fast, famously drought-tolerant palm; water young ones to settle them in, then it asks for very little and shrugs off heat and poor soil. An occasional deep watering keeps the crown full.",
+    "inatTaxonId": 79521,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "westringia-fruticosa",
+    "latinName": "Westringia fruticosa",
+    "commonNames": [
+      "Coast rosemary",
+      "Australian rosemary",
+      "Native rosemary"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "It looks like rosemary but is even tougher about coastal wind and salt; give it full sun and let the soil dry well between waterings. A light shearing now and then keeps the soft grey mound tidy.",
+    "inatTaxonId": 353888,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "wisteria-sinensis",
+    "latinName": "Wisteria sinensis",
+    "commonNames": [
+      "Chinese wisteria",
+      "Wisteria"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 20,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "The seeds and pods are toxic if eaten, best kept in mind where children or pets explore.",
+    "careNotes": "Full sun and a very strong support are the essentials; water while young, then it tolerates dry spells well. Prune twice a year, in midsummer and again in winter, to rein it in and boost the spring flower show.",
+    "inatTaxonId": 127306,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  }
+]

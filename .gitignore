@@ -1,0 +1,14 @@
+# ETL working artifacts — large upstream dumps and intermediate cross-check output.
+# The curated source rows under data/ and the built dist/ are committed; the raw
+# upstream dumps are not (fetch them with the etl/ scripts as needed).
+etl/out/*
+!etl/out/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store

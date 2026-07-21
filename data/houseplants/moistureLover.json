@@ -1,0 +1,509 @@
+[
+  {
+    "id": "adiantum-raddianum",
+    "latinName": "Adiantum raddianum",
+    "commonNames": [
+      "Maidenhair fern",
+      "Delta maidenhair",
+      "Adiantum"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 47,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "The delicate fronds crisp quickly if the mix ever dries out, so keep it consistently moist and the air humid — a steamy bathroom suits it well. Trim any browned fronds at the base and fresh ones will follow.",
+    "inatTaxonId": 158023,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "asplenium-nidus",
+    "latinName": "Asplenium nidus",
+    "commonNames": [
+      "Bird's nest fern",
+      "Nest fern",
+      "Asplenium"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "Water the mix around the rosette rather than into the central 'nest', which can rot if it stays wet. Keep it lightly moist in medium light with humid air, and handle the new fronds gently as they unfurl.",
+    "inatTaxonId": 84356,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "coleus-scutellarioides",
+    "latinName": "Coleus scutellarioides",
+    "commonNames": [
+      "Coleus",
+      "Painted nettle",
+      "Flame nettle"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains aromatic oils that are listed as toxic to cats and dogs if eaten — worth keeping out of reach.",
+    "careNotes": "Grown for its colourful leaves, it likes steady moisture and flags fast if the mix dries out, so water before it wilts. Pinch out the flower spikes and growing tips to keep the foliage full and richly coloured.",
+    "inatTaxonId": 291284,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "ctenanthe-burle-marxii",
+    "latinName": "Ctenanthe burle-marxii",
+    "commonNames": [
+      "Never-never plant",
+      "Fishbone prayer plant",
+      "Ctenanthe"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "Keep the mix evenly moist and the air humid, and give it medium, indirect light to keep the fishbone banding distinct. A little more relaxed than the fussier calatheas, though it still dislikes drying out fully.",
+    "inatTaxonId": 480528,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "davallia-fejeensis",
+    "latinName": "Davallia fejeensis",
+    "commonNames": [
+      "Rabbit's foot fern",
+      "Rabbit foot fern",
+      "Davallia"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "The furry rhizomes that creep over the pot rim are part of the charm — leave them sitting on the surface rather than burying them. Keep the mix lightly and evenly moist in medium, indirect light, and mist now and then if the air runs dry.",
+    "inatTaxonId": 354683,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "episcia-cupreata",
+    "latinName": "Episcia cupreata",
+    "commonNames": [
+      "Flame violet",
+      "Carpet plant",
+      "Episcia"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "A warmth-loving creeper that likes its mix kept evenly moist and its air humid; water before the surface dries far, using tepid water to keep the velvety leaves happy. Good drainage lets the crown stay sound even as the soil stays damp.",
+    "inatTaxonId": 286913,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "goeppertia-crocata",
+    "latinName": "Goeppertia crocata",
+    "commonNames": [
+      "Eternal flame",
+      "Eternal flame calathea",
+      "Calathea",
+      "Crocata"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 46,
+    "bandHighPct": 50,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "Grown as much for its upright orange bracts as its dark, quilted leaves, it likes even moisture and humid air. Give it bright, filtered light to encourage the flowers and let only the top of the mix dry between drinks.",
+    "inatTaxonId": 846890,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "goeppertia-insignis",
+    "latinName": "Goeppertia insignis",
+    "commonNames": [
+      "Rattlesnake plant",
+      "Rattlesnake calathea",
+      "Calathea",
+      "Lancifolia"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "Keep the mix lightly and steadily moist and the humidity up, and the long wavy leaves will rise at night and relax by day. It is among the more forgiving of the group but still dislikes drying out fully or standing in water.",
+    "inatTaxonId": 867364,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "goeppertia-kegeljanii",
+    "latinName": "Goeppertia kegeljanii",
+    "commonNames": [
+      "Network calathea",
+      "Mosaic calathea",
+      "Calathea",
+      "Musaica"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 46,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "The intricate mosaic veining is the draw, and it is a touch more forgiving than its fussier relatives. Keep the mix evenly moist in medium, indirect light and it will build a dense mound of patterned leaves.",
+    "inatTaxonId": 1127342,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "goeppertia-orbifolia",
+    "latinName": "Goeppertia orbifolia",
+    "commonNames": [
+      "Round-leaf calathea",
+      "Orbifolia",
+      "Calathea"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "Keep the mix evenly moist and the air humid, and give it medium, indirect light so the wide silver banding stays crisp. Like its relatives it prefers rested or filtered water, since hard tap can brown the leaf edges.",
+    "inatTaxonId": 866988,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "goeppertia-ornata",
+    "latinName": "Goeppertia ornata",
+    "commonNames": [
+      "Pinstripe calathea",
+      "Pinstripe plant",
+      "Calathea",
+      "Ornata"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 46,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "Keep the mix evenly moist and the air on the humid side so the fine pink pinstripes stay sharp. Medium, indirect light suits it; harsh sun fades the lines and can scorch the leaves.",
+    "inatTaxonId": 930131,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "goeppertia-roseopicta",
+    "latinName": "Goeppertia roseopicta",
+    "commonNames": [
+      "Rose-painted calathea",
+      "Rosy calathea",
+      "Calathea",
+      "Roseopicta"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "Keep the mix evenly moist and the air humid, and use filtered or rested water to keep the painted markings clean. Medium, indirect light is plenty; direct sun washes out the rosy tones.",
+    "inatTaxonId": 1154562,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "goeppertia-veitchiana-medallion",
+    "latinName": "Goeppertia veitchiana 'Medallion'",
+    "commonNames": [
+      "Medallion calathea",
+      "Medallion",
+      "Calathea"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 46,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "Water when the very top of the mix begins to dry and keep the surrounding air humid, and the rounded leaves will lift and fold with the light through the day. Medium, indirect light keeps the feathered pattern and wine-red undersides at their best.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "goeppertia-white-fusion",
+    "latinName": "Goeppertia 'White Fusion'",
+    "commonNames": [
+      "White fusion calathea",
+      "White fusion",
+      "Calathea"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 47,
+    "bandHighPct": 50,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "The painterly white variegation is thirsty for humidity, so a bright bathroom or a pebble tray suits it well. Keep the mix evenly moist and give it bright, filtered light to hold the marbling.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "goeppertia-zebrina",
+    "latinName": "Goeppertia zebrina",
+    "commonNames": [
+      "Zebra calathea",
+      "Zebra plant",
+      "Calathea",
+      "Zebrina"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 46,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "The soft, velvety leaves like even moisture and humid air, with medium, indirect light to keep the zebra banding bold. Let only the very surface dry between waterings and keep it clear of cold draughts.",
+    "inatTaxonId": 1172861,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "hypoestes-phyllostachya",
+    "latinName": "Hypoestes phyllostachya",
+    "commonNames": [
+      "Polka dot plant",
+      "Freckle face",
+      "Measles plant"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "A thirsty little plant that wilts quickly when dry and perks up soon after a drink, so keep the mix consistently moist. Bright light keeps the pink freckling strong, and a regular pinch stops it turning leggy.",
+    "inatTaxonId": 164011,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "maranta-leuconeura",
+    "latinName": "Maranta leuconeura",
+    "commonNames": [
+      "Prayer plant",
+      "Herringbone plant",
+      "Maranta",
+      "Rabbit's tracks"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "The classic prayer plant, folding its leaves upright each evening and opening them by morning. Keep the mix lightly moist and the air humid, and give it medium, indirect light out of direct sun.",
+    "inatTaxonId": 366346,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "microsorum-musifolium",
+    "latinName": "Microsorum musifolium",
+    "commonNames": [
+      "Crocodile fern",
+      "Crocodyllus fern",
+      "Microsorum"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "Named for the crocodile-skin texture of its long fronds, it likes even moisture and warm, humid air. Give it medium, indirect light and let just the surface dry before watering again.",
+    "inatTaxonId": 431312,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "nephrolepis-obliterata",
+    "latinName": "Nephrolepis obliterata",
+    "commonNames": [
+      "Kimberly Queen fern",
+      "Australian sword fern",
+      "Kimberly queen"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A tidier, more upright cousin of the Boston fern that copes with a little more sun and drier air. Keep the mix evenly moist through the warm months and give it a good drink whenever the surface starts to dry.",
+    "inatTaxonId": 369875,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "stromanthe-thalia-triostar",
+    "latinName": "Stromanthe thalia 'Triostar'",
+    "commonNames": [
+      "Triostar stromanthe",
+      "Stromanthe",
+      "Magenta triostar"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 46,
+    "bandHighPct": 50,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "The pink-and-cream variegation holds best in bright, filtered light — brighter than most of its relatives want. Keep the mix evenly moist and the air humid, and turn it now and then so it colours evenly.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  }
+]

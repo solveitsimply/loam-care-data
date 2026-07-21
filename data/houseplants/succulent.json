@@ -1,0 +1,741 @@
+[
+  {
+    "id": "aristaloe-aristata",
+    "latinName": "Aristaloe aristata",
+    "commonNames": [
+      "Lace aloe",
+      "Torch plant",
+      "Guinea-fowl aloe"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": "In common with other aloe relatives, the sap can upset pets if eaten, so keep it out of reach.",
+    "careNotes": "A small rosette that wants the mix fully dry between waterings and bright light out of the fiercest midday sun. Water at the base rather than into the centre so the crown never sits wet.",
+    "inatTaxonId": 580226,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "astrophytum-myriostigma",
+    "latinName": "Astrophytum myriostigma",
+    "commonNames": [
+      "Bishop's cap cactus",
+      "Bishop's hat",
+      "Bishop's miter cactus",
+      "Astrophytum"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 18,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A spineless, star-shaped cactus flecked with white; give it strong light and let the mix dry fully between waterings. Keep it especially dry through winter, when a cool rest helps it flower come spring.",
+    "inatTaxonId": 206444,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "beaucarnea-recurvata",
+    "latinName": "Beaucarnea recurvata",
+    "commonNames": [
+      "Ponytail palm",
+      "Elephant's foot",
+      "Bottle palm"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Not a true palm but a succulent that stores water in its swollen base, so it needs far less than its size suggests. Give it bright light, let the mix dry right out, and water sparingly — especially in winter.",
+    "inatTaxonId": 206192,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "ceropegia-woodii",
+    "latinName": "Ceropegia woodii",
+    "commonNames": [
+      "String of hearts",
+      "String-of-hearts",
+      "Rosary vine",
+      "Chain of hearts"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Trailing stems of marbled, heart-shaped leaves grow from small tubers and store water well, so let the mix dry out fully between waterings. It cascades happily in bright light and is content in a snug pot for a long time.",
+    "inatTaxonId": 418734,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "crassula-perforata",
+    "latinName": "Crassula perforata",
+    "commonNames": [
+      "String of buttons",
+      "Necklace vine",
+      "Pagoda plant",
+      "Buttons on a string"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": "Listed as mildly toxic to cats and dogs if the leaves are chewed.",
+    "careNotes": "Let the mix dry out completely between waterings; the stacked, triangular leaves store water and colour up rose at the edges in bright light. Leggy, spaced-out growth is a sign it wants a sunnier spot.",
+    "inatTaxonId": 524336,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "curio-peregrinus",
+    "latinName": "Curio × peregrinus",
+    "commonNames": [
+      "String of dolphins",
+      "String-of-dolphins",
+      "Dolphin plant"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": "The sap can irritate skin, and the leaves are listed as toxic to cats and dogs if eaten.",
+    "careNotes": "A cross whose curved leaves look like leaping dolphins, a shape that stays crispest in bright light. Let the mix dry out completely between waterings — like its relatives, it holds water in its leaves and dislikes staying wet.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "curio-radicans",
+    "latinName": "Curio radicans",
+    "commonNames": [
+      "String of bananas",
+      "String-of-bananas",
+      "Banana vine"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": "The sap can irritate skin, and the leaves are listed as toxic to cats and dogs if eaten.",
+    "careNotes": "The plump, banana-shaped leaves are a water store, so let the mix dry out completely between waterings and grow it lean in bright light. Faster and more forgiving than string of pearls, it drapes quickly from a hanging pot.",
+    "inatTaxonId": 913212,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "dracaena-angolensis",
+    "latinName": "Dracaena angolensis",
+    "commonNames": [
+      "African spear",
+      "Cylindrical snake plant",
+      "Spear sansevieria"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": "Contains saponins — best kept away from cats and dogs that like to nibble.",
+    "careNotes": "About as drought-proof as houseplants get: let the mix dry almost completely, then water sparingly, and barely at all in winter. Bright light suits it, and soft, mushy spears are the sign it has had too much.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "dracaena-trifasciata-hahnii",
+    "latinName": "Dracaena trifasciata 'Hahnii'",
+    "commonNames": [
+      "Bird's nest snake plant",
+      "Dwarf snake plant",
+      "Bird's nest sansevieria"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "low",
+    "humidity": "low",
+    "toxicityNote": "Contains saponins — best kept away from cats and dogs that like to nibble.",
+    "careNotes": "A compact rosette version of the snake plant with the same easy temperament: let the mix dry out, then water sparingly. It copes with low light and infrequent watering better than almost anything, so lean toward doing less.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "dracaena-trifasciata-laurentii",
+    "latinName": "Dracaena trifasciata 'Laurentii'",
+    "commonNames": [
+      "Variegated snake plant",
+      "Gold-edged snake plant",
+      "Laurentii snake plant",
+      "Mother-in-law's tongue"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "medium",
+    "humidity": "low",
+    "toxicityNote": "Contains saponins — best kept away from cats and dogs that like to nibble.",
+    "careNotes": "About as forgiving as houseplants get: let the mix dry almost completely, then water sparingly, and ease right off in winter. The gold-edged leaves keep their colour best in brighter light, though it tolerates a dim corner without complaint.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "echeveria-perle-von-nurnberg",
+    "latinName": "Echeveria 'Perle von Nürnberg'",
+    "commonNames": [
+      "Perle von Nürnberg",
+      "Pearl echeveria",
+      "Echeveria hybrid"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Let the mix dry out completely, then water at the base to keep the powdery rosette dry and its lavender bloom intact. Give it the brightest windowsill you have; a stretching, leggy stem means it is reaching for more light.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "euphorbia-tirucalli",
+    "latinName": "Euphorbia tirucalli",
+    "commonNames": [
+      "Firestick plant",
+      "Sticks on fire",
+      "Pencil cactus",
+      "Pencil tree"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 18,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": "The milky sap is a strong skin and eye irritant — wear gloves and eye protection when cutting it, wash up well afterwards, and keep it away from pets and children.",
+    "careNotes": "Very drought-tolerant — let the mix dry out completely and water only lightly, especially in winter. The stems flush orange-red in strong sun and stay greener in shade, so the brighter the spot, the better the colour.",
+    "inatTaxonId": 162855,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "euphorbia-trigona",
+    "latinName": "Euphorbia trigona",
+    "commonNames": [
+      "African milk tree",
+      "Cathedral cactus",
+      "Candelabra cactus",
+      "Friendship cactus"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": "The milky sap is a skin and eye irritant — wear gloves when pruning, wash your hands afterwards, and keep cuttings away from pets and children.",
+    "careNotes": "Treat it like a cactus: let the mix dry fully, water sparingly, and give it bright light for upright, even growth. Leaning stems are just reaching toward the light, so turn the pot now and then.",
+    "inatTaxonId": 322318,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "gasteria-bicolor",
+    "latinName": "Gasteria bicolor",
+    "commonNames": [
+      "Ox tongue",
+      "Ox-tongue gasteria",
+      "Lawyer's tongue",
+      "Gasteria"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "medium",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Unusually shade-tolerant for a succulent, it is happy in medium light out of harsh sun, which can scorch the leaves. Let the mix dry between waterings and pour at the base to keep the tongue-shaped leaves dry.",
+    "inatTaxonId": 586144,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "graptopetalum-paraguayense",
+    "latinName": "Graptopetalum paraguayense",
+    "commonNames": [
+      "Ghost plant",
+      "Mother-of-pearl plant",
+      "Graptopetalum"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "One of the most forgiving rosettes: soak it, then wait until the mix is bone dry before the next drink. Dropped leaves root readily where they land, so it fills a pot in its own time, and leggy growth simply wants more sun.",
+    "inatTaxonId": 273763,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "graptoveria-fred-ives",
+    "latinName": "× Graptoveria 'Fred Ives'",
+    "commonNames": [
+      "Fred Ives graptoveria",
+      "Fred Ives",
+      "Graptoveria"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Water only once the mix has fully dried, pouring at the base to keep the large rosette clean. Its colour deepens to bronze and rose in strong light and fades toward green in shade, so give it the brightest spot you can.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "gymnocalycium-mihanovichii-hibotan",
+    "latinName": "Gymnocalycium mihanovichii 'Hibotan'",
+    "commonNames": [
+      "Moon cactus",
+      "Ruby ball cactus",
+      "Hibotan cactus"
+    ],
+    "category": "succulent",
+    "bandLowPct": 18,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "The colourful top is grafted onto a green rootstock and depends on it entirely, so give it bright light out of scorching midday sun. Water once the mix has dried; the rootstock likes a touch more moisture than a desert cactus, but never sits wet.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "haworthiopsis-fasciata",
+    "latinName": "Haworthiopsis fasciata",
+    "commonNames": [
+      "Zebra haworthia",
+      "Zebra cactus",
+      "Zebra plant"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A neat, slow grower that takes less light than most succulents and likes the mix fully dry between drinks. Water around the base rather than into the rosette so the centre never stays damp.",
+    "inatTaxonId": 577645,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "kalanchoe-blossfeldiana",
+    "latinName": "Kalanchoe blossfeldiana",
+    "commonNames": [
+      "Flaming Katy",
+      "Kalanchoe",
+      "Christmas kalanchoe",
+      "Florist kalanchoe"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": "Contains compounds that can affect the heart if eaten in quantity — best sited out of reach of pets and small children.",
+    "careNotes": "A succulent grown for its long-lasting flower clusters: let the mix dry out well between waterings and give it bright light. After a flush fades, a trim and a spell of brighter light help it build up to bloom again.",
+    "inatTaxonId": 164326,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "kalanchoe-luciae",
+    "latinName": "Kalanchoe luciae",
+    "commonNames": [
+      "Paddle plant",
+      "Flapjacks",
+      "Flapjack kalanchoe"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": "Like others in its genus, the leaves contain compounds that can upset cats and dogs if eaten — best kept out of reach.",
+    "careNotes": "Water only when the mix is fully dry, and give it as much bright light as you can — strong light is what blushes the leaf edges red. Pale, flat-green paddles simply mean it would like more sun.",
+    "inatTaxonId": 431188,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "kalanchoe-tomentosa",
+    "latinName": "Kalanchoe tomentosa",
+    "commonNames": [
+      "Panda plant",
+      "Pussy ears",
+      "Chocolate soldier",
+      "Kalanchoe"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": "Kalanchoe leaves contain compounds that can upset cats and dogs if eaten — best kept out of nibbling reach.",
+    "careNotes": "Let the mix dry out fully, and water at the base — the fuzzy leaves hold moisture and mark easily if splashed. It is happy in ordinary room warmth and bright light, and wants very little water through winter.",
+    "inatTaxonId": 335091,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "lithops",
+    "latinName": "Lithops",
+    "commonNames": [
+      "Living stones",
+      "Pebble plants",
+      "Flowering stones",
+      "Living stone"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 18,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "These mimic pebbles and need very little water — soak lightly only when the mix is bone dry in spring and autumn, and none at all while they rest and renew in high summer and winter. Bright, direct light keeps them squat; too little and they stretch and lose their stone-like shape.",
+    "inatTaxonId": 186097,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "mammillaria-hahniana",
+    "latinName": "Mammillaria hahniana",
+    "commonNames": [
+      "Old lady cactus",
+      "Pincushion cactus",
+      "Birthday cake cactus",
+      "Mammillaria"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 18,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "The fine spines catch skin easily, so handle with folded paper or gloves when repotting.",
+    "careNotes": "A desert cactus that wants the brightest light you can give and the mix fully dry between soaks, tapering to almost nothing over winter. A cool, dry winter rest encourages its ring of small spring flowers.",
+    "inatTaxonId": 206461,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "opuntia-microdasys",
+    "latinName": "Opuntia microdasys",
+    "commonNames": [
+      "Bunny ears cactus",
+      "Polka-dot cactus",
+      "Angel's wings"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 18,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": "The tufts are fine, barbed glochids that lodge in skin at a touch — handle with tongs or thick gloves and site it out of reach.",
+    "careNotes": "Give it bright light and let the mix dry out completely between waterings, with next to none in winter. It grows in flat, branching pads at its own pace and asks for very little beyond sun and sharp drainage.",
+    "inatTaxonId": 78267,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "pachyphytum-oviferum",
+    "latinName": "Pachyphytum oviferum",
+    "commonNames": [
+      "Moonstones",
+      "Sugar almond plant",
+      "Pachyphytum"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Let the mix dry completely between waterings; the plump, pastel leaves are a full water store. Handle them as little as you can, since the silvery bloom that gives them their glow rubs off at a touch.",
+    "inatTaxonId": 276095,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "portulacaria-afra",
+    "latinName": "Portulacaria afra",
+    "commonNames": [
+      "Elephant bush",
+      "Dwarf jade",
+      "Spekboom",
+      "Miniature jade"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A very forgiving miniature-jade look-alike: let the mix dry between waterings and give it bright light for dense, compact growth. It takes happily to pruning and makes an easy bonsai or windowsill shrub.",
+    "inatTaxonId": 326086,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "schlumbergera-truncata",
+    "latinName": "Schlumbergera truncata",
+    "commonNames": [
+      "Christmas cactus",
+      "Thanksgiving cactus",
+      "Holiday cactus",
+      "Crab cactus"
+    ],
+    "category": "succulent",
+    "bandLowPct": 18,
+    "bandHighPct": 20,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Unlike desert cacti, this forest species likes bright indirect light and a little more moisture — water when the top inch or two has dried, not bone dry. Cooler nights and shorter autumn days are what set the winter flower buds.",
+    "inatTaxonId": 51223,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "sedum-morganianum",
+    "latinName": "Sedum morganianum",
+    "commonNames": [
+      "Burro's tail",
+      "Donkey's tail",
+      "Sedum"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Water when the mix has dried, then let it drain freely; in a hanging pot the trailing stems can go a little longer between drinks. The bead-like leaves detach at the lightest knock, so hang it somewhere it won't be brushed past.",
+    "inatTaxonId": 276072,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "yucca-gigantea",
+    "latinName": "Yucca gigantea",
+    "commonNames": [
+      "Spineless yucca",
+      "Stick yucca",
+      "Yucca cane",
+      "Giant yucca"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": "Contains saponins — best kept away from cats and dogs that like to nibble.",
+    "careNotes": "Bright light and a thorough soak only once the mix has dried well — it is built for lean, dry spells and sulks in constant damp. Water much less through the cooler months.",
+    "inatTaxonId": 201452,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  }
+]

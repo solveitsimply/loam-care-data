@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "abelmoschus-esculentus",
+    "latinName": "Abelmoschus esculentus",
+    "commonNames": [
+      "Okra",
+      "Ladies' fingers",
+      "Gumbo",
+      "Bhindi"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 35,
+    "bandHighPct": 42,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A heat-lover that thrives in full sun and shrugs off dry spells once established. Water deeply now and then, and pick the pods young and often while they are still tender.",
+    "inatTaxonId": 157765,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "allium-ampeloprasum-porrum-group",
+    "latinName": "Allium ampeloprasum (Porrum Group)",
+    "commonNames": [
+      "Leek",
+      "Garden leek"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 38,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "Leeks belong to the onion family, which is toxic to cats and dogs — keep trimmings away from them.",
+    "careNotes": "A long-season crop that likes steady moisture and rich soil. Draw soil up around the stems as they grow to blanch that long white shank.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "allium-cepa",
+    "latinName": "Allium cepa",
+    "commonNames": [
+      "Onion",
+      "Bulb onion",
+      "Common onion",
+      "Brown onion"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 36,
+    "bandHighPct": 42,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "Onions are in the allium family, which is toxic to cats and dogs — keep peelings and trimmings out of their reach.",
+    "careNotes": "Give it full sun and steady moisture while the leaves are growing. Ease off watering once the bulbs swell and the tops flop, then lift and cure them somewhere dry and airy.",
+    "inatTaxonId": 48592,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "allium-sativum",
+    "latinName": "Allium sativum",
+    "commonNames": [
+      "Garlic"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 35,
+    "bandHighPct": 42,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "Like onions, garlic is toxic to cats and dogs — keep stray cloves and trimmings away from curious pets.",
+    "careNotes": "Plant the cloves in autumn for a summer harvest, keeping the soil lightly moist through leafy growth. Stop watering as the lower leaves brown, then lift and cure the bulbs in a dry, airy spot.",
+    "inatTaxonId": 75363,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "anethum-graveolens",
+    "latinName": "Anethum graveolens",
+    "commonNames": [
+      "Dill",
+      "Dill weed"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 38,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A feathery annual that likes full sun and steady moisture; if it dries out it bolts early. Sow a fresh pinch every few weeks for a continuous supply, and leave a plant or two to flower for the seed heads.",
+    "inatTaxonId": 75445,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "anthriscus-cerefolium",
+    "latinName": "Anthriscus cerefolium",
+    "commonNames": [
+      "Chervil",
+      "French parsley",
+      "Garden chervil"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 40,
+    "bandHighPct": 45,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A delicate, anise-scented annual that prefers cool conditions, part shade, and consistently moist soil. It bolts quickly in heat and strong sun, so sow it in the milder months and in small, frequent batches.",
+    "inatTaxonId": 158434,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "artemisia-dracunculus-var-sativa",
+    "latinName": "Artemisia dracunculus var. sativa",
+    "commonNames": [
+      "French tarragon",
+      "Tarragon",
+      "Estragon"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 35,
+    "bandHighPct": 42,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Grows best in full sun with sharp drainage, and prefers to dry a little between waterings rather than sit damp. True French tarragon comes from a division or cutting rather than seed, and a light winter mulch helps it through the cold.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "beta-vulgaris-subsp-cicla",
+    "latinName": "Beta vulgaris subsp. cicla",
+    "commonNames": [
+      "Swiss chard",
+      "Chard",
+      "Silverbeet",
+      "Rainbow chard"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 40,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Forgiving and productive: keep the soil evenly moist and it will crop for months. Harvest the outer stalks and the centre keeps growing right through the season.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "beta-vulgaris-subsp-vulgaris",
+    "latinName": "Beta vulgaris subsp. vulgaris",
+    "commonNames": [
+      "Beet",
+      "Beetroot",
+      "Garden beet",
+      "Table beet"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 38,
+    "bandHighPct": 44,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Give it even moisture for tender roots and a steady, unchecked run of growth. The young leaves are edible too, so thin the row and use the trimmings.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "borago-officinalis",
+    "latinName": "Borago officinalis",
+    "commonNames": [
+      "Borage",
+      "Starflower",
+      "Bee bread"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 35,
+    "bandHighPct": 42,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "Contains small amounts of pyrrolizidine alkaloids — lovely as an occasional edible flower, but not for eating in quantity.",
+    "careNotes": "A robust, bee-friendly annual with edible blue star flowers, happy in full sun with average watering. It self-seeds prolifically, so pull the seedlings you don't want; the leaves and stems are pleasantly bristly to the touch.",
+    "inatTaxonId": 52287,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "brassica-oleracea-acephala-group",
+    "latinName": "Brassica oleracea (Acephala Group)",
+    "commonNames": [
+      "Kale",
+      "Curly kale",
+      "Borecole"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 40,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "An easygoing leafy green that likes steady moisture and full sun. Pick the outer leaves as you need them and the plant will keep sending up more from the centre.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "brassica-oleracea-capitata-group",
+    "latinName": "Brassica oleracea (Capitata Group)",
+    "commonNames": [
+      "Cabbage",
+      "Head cabbage",
+      "Green cabbage"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 40,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Likes full sun and consistent moisture as the heads firm up. Even watering helps keep the heads from splitting, so aim for steady rather than feast-or-famine.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "brassica-oleracea-italica-group",
+    "latinName": "Brassica oleracea (Italica Group)",
+    "commonNames": [
+      "Broccoli",
+      "Calabrese",
+      "Sprouting broccoli"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 40,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Wants full sun and steady, even moisture to form tight heads. Keep it watered through head formation, and cut the main head before the buds open to encourage side shoots.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "citrullus-lanatus",
+    "latinName": "Citrullus lanatus",
+    "commonNames": [
+      "Watermelon"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 38,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Give it a long, warm season and deep, regular watering while the vines run and the fruit sizes up. Ease back as the melons near ripeness so the flavour stays concentrated.",
+    "inatTaxonId": 70054,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "coriandrum-sativum",
+    "latinName": "Coriandrum sativum",
+    "commonNames": [
+      "Cilantro",
+      "Coriander",
+      "Chinese parsley"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 38,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Sow little and often and keep the soil evenly moist; a spell of heat or dryness sends it rushing to flower. Picking the outer leaves regularly, and giving it some afternoon relief in high summer, keeps tender growth coming for longer.",
+    "inatTaxonId": 67759,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "cucumis-melo",
+    "latinName": "Cucumis melo",
+    "commonNames": [
+      "Cantaloupe",
+      "Muskmelon",
+      "Melon"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 38,
+    "bandHighPct": 44,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Wants heat, full sun, and steady moisture while the vines and fruit are growing. Ease off watering as the melons ripen to concentrate the sweetness, and slip a board or mulch under each fruit to keep it clean.",
+    "inatTaxonId": 76538,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "cucumis-sativus",
+    "latinName": "Cucumis sativus",
+    "commonNames": [
+      "Cucumber",
+      "Slicing cucumber",
+      "Garden cucumber"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 40,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Give it steady, deep watering and a trellis to climb, as dry spells while the fruit is forming are the usual cause of bitter, misshapen cucumbers. Water at the base and mulch to keep the moisture even through hot spells.",
+    "inatTaxonId": 54919,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "cucurbita-maxima",
+    "latinName": "Cucurbita maxima",
+    "commonNames": [
+      "Pumpkin",
+      "Field pumpkin",
+      "Winter squash"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 38,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Give the sprawling vines room, full sun, and a deep soak as the fruit swells. Ease back on water once the pumpkins colour up and the skins harden for storage.",
+    "inatTaxonId": 122866,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "cucurbita-pepo",
+    "latinName": "Cucurbita pepo",
+    "commonNames": [
+      "Zucchini",
+      "Courgette",
+      "Summer squash"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 40,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A thirsty, fast grower that wants deep, even watering and plenty of sun. Water at the base rather than over the big leaves, and pick the courgettes young and often to keep more coming.",
+    "inatTaxonId": 1599236,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "cynara-cardunculus-var-scolymus",
+    "latinName": "Cynara cardunculus var. scolymus",
+    "commonNames": [
+      "Artichoke",
+      "Globe artichoke",
+      "French artichoke"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 38,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A handsome perennial for a sunny bed that likes deep, regular watering while the buds form. Cut the buds while they are still tight, and it will send up more over the season.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "daucus-carota-subsp-sativus",
+    "latinName": "Daucus carota subsp. sativus",
+    "commonNames": [
+      "Carrot",
+      "Garden carrot"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 38,
+    "bandHighPct": 44,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Keep the soil evenly moist, especially while the seed is germinating and the roots are sizing up. Steady moisture gives sweeter, straighter roots and helps stop them splitting.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "dysphania-ambrosioides",
+    "latinName": "Dysphania ambrosioides",
+    "commonNames": [
+      "Epazote",
+      "Mexican tea",
+      "Wormseed"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 35,
+    "bandHighPct": 40,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "Used only in small culinary amounts — the concentrated leaf oil is potent, so a little goes a long way.",
+    "careNotes": "A vigorous, pungent annual traditionally cooked with beans; it takes full sun and modest water and is drought-tolerant once going. Pinch out the flowers to slow its very willing self-seeding.",
+    "inatTaxonId": 76746,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "eruca-vesicaria",
+    "latinName": "Eruca vesicaria",
+    "commonNames": [
+      "Arugula",
+      "Rocket",
+      "Salad rocket",
+      "Roquette"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 42,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Fast and shallow-rooted, so keep the soil lightly and evenly moist for tender leaves. Heat and dryness turn it sharp and send it to seed, so pick young and often.",
+    "inatTaxonId": 77058,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "foeniculum-vulgare",
+    "latinName": "Foeniculum vulgare",
+    "commonNames": [
+      "Fennel",
+      "Common fennel",
+      "Bronze fennel"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 35,
+    "bandHighPct": 42,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Give it full sun and free-draining soil; once established it shrugs off dry spells and asks for little. It self-seeds enthusiastically, so snip the flower heads before they scatter if you would rather keep it in one place.",
+    "inatTaxonId": 53052,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "ipomoea-batatas",
+    "latinName": "Ipomoea batatas",
+    "commonNames": [
+      "Sweet potato",
+      "Kumara",
+      "Batata"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 35,
+    "bandHighPct": 42,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A heat-lover that romps away in full sun and tolerates dry spells once the vines take hold. Give it a deep drink now and then, easing off in the last few weeks before you dig the roots.",
+    "inatTaxonId": 62941,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "lactuca-sativa",
+    "latinName": "Lactuca sativa",
+    "commonNames": [
+      "Lettuce",
+      "Garden lettuce",
+      "Leaf lettuce"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 42,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Shallow-rooted and quick to wilt, so keep the soil consistently and lightly moist. In hot spells give it a little afternoon shade to slow it bolting to seed.",
+    "inatTaxonId": 122976,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "levisticum-officinale",
+    "latinName": "Levisticum officinale",
+    "commonNames": [
+      "Lovage",
+      "Love parsley",
+      "Sea parsley"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 40,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "Like others in the carrot family, its sap can leave skin more sensitive to sunlight, so it is worth washing your hands after cutting it back.",
+    "careNotes": "A big, celery-scented perennial that likes deep, rich soil kept evenly moist, in full sun or a little shade. Cut it back through the season for fresh young leaves, and it dies down over winter to return in spring.",
+    "inatTaxonId": 59432,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "matricaria-chamomilla",
+    "latinName": "Matricaria chamomilla",
+    "commonNames": [
+      "German chamomile",
+      "Chamomile",
+      "Scented mayweed"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 35,
+    "bandHighPct": 42,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "As a daisy relative, it can prompt a reaction in people who are sensitive to ragweed and similar plants.",
+    "careNotes": "An easy, sun-loving annual for well-drained soil and modest watering. Pick the little daisy flowers often to encourage more, and let a few set seed and it will happily return the following year.",
+    "inatTaxonId": 77965,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "melissa-officinalis",
+    "latinName": "Melissa officinalis",
+    "commonNames": [
+      "Lemon balm",
+      "Melissa",
+      "Sweet balm"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 38,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A vigorous, lemon-scented member of the mint family that likes steady moisture and appreciates a little afternoon shade where summers are hot. It self-seeds and spreads freely, so a pot or a hard chop before it flowers keeps it in bounds.",
+    "inatTaxonId": 59901,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "nepeta-cataria",
+    "latinName": "Nepeta cataria",
+    "commonNames": [
+      "Catnip",
+      "Catmint",
+      "Catwort"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 35,
+    "bandHighPct": 40,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "An easy, aromatic member of the mint family for full sun and average water, drought-tolerant once established. Cats are strongly drawn to it and may flatten a plant, so site it somewhere a little rough affection won't matter.",
+    "inatTaxonId": 48622,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "origanum-majorana",
+    "latinName": "Origanum majorana",
+    "commonNames": [
+      "Marjoram",
+      "Sweet marjoram",
+      "Knotted marjoram"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 35,
+    "bandHighPct": 40,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A tender, sweet-flavoured relative of oregano that likes full sun and free-draining soil, watered once the surface has dried. Trim it regularly to keep it compact, and bring a pot in or resow where winters turn frosty.",
+    "inatTaxonId": 165925,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "perilla-frutescens",
+    "latinName": "Perilla frutescens",
+    "commonNames": [
+      "Shiso",
+      "Perilla",
+      "Beefsteak plant"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 38,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "A common culinary herb for people, though the foliage can be toxic to grazing livestock such as horses and cattle, so keep it away from pasture.",
+    "careNotes": "A leafy annual grown for its aromatic red or green leaves, happy in full sun to light shade with evenly moist soil. Pinch out the flower spikes to keep tender leaves coming, and it will self-seed freely if you let a few run.",
+    "inatTaxonId": 119136,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "phaseolus-vulgaris",
+    "latinName": "Phaseolus vulgaris",
+    "commonNames": [
+      "Green bean",
+      "Snap bean",
+      "French bean",
+      "Bush bean"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 38,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Easy and productive: keep the soil evenly moist, especially once the flowers and pods appear. Pick regularly to keep the plants cropping, and give pole types something to climb.",
+    "inatTaxonId": 122850,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "pisum-sativum",
+    "latinName": "Pisum sativum",
+    "commonNames": [
+      "Garden pea",
+      "English pea",
+      "Shelling pea",
+      "Snap pea"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 40,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A cool-season crop that likes steady moisture and something to scramble up. Water evenly while the pods are filling, and pick often to keep the vines producing.",
+    "inatTaxonId": 54522,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "raphanus-sativus",
+    "latinName": "Raphanus sativus",
+    "commonNames": [
+      "Radish",
+      "Garden radish",
+      "Salad radish"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 40,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Quick and easy: keep the soil evenly moist so the roots stay crisp and mild. Grown too dry they turn woody and hot, so don't let them check, and pull them young.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "rumex-scutatus",
+    "latinName": "Rumex scutatus",
+    "commonNames": [
+      "French sorrel",
+      "Buckler-leaf sorrel",
+      "Sorrel"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 40,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "The tangy leaves are high in oxalic acid — enjoyable in small amounts and best eaten in moderation.",
+    "careNotes": "A hardy perennial grown for its sharp, lemony leaves; keep the soil moist for tender growth and pick the young leaves first. Snipping off the flower stalks as they appear keeps it leafy for longer.",
+    "inatTaxonId": 333937,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "sanguisorba-minor",
+    "latinName": "Sanguisorba minor",
+    "commonNames": [
+      "Salad burnet",
+      "Garden burnet",
+      "Burnet"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 35,
+    "bandHighPct": 42,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A hardy little perennial with cucumber-flavoured leaves, happy in full sun to part shade with average water. Pick the young inner leaves for the mildest taste and remove flower stalks to keep fresh growth coming; it stays semi-evergreen in mild winters.",
+    "inatTaxonId": 55736,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "solanum-tuberosum",
+    "latinName": "Solanum tuberosum",
+    "commonNames": [
+      "Potato",
+      "Garden potato",
+      "Irish potato"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 38,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "The leaves, sprouts, and any green-tinged skin contain solanine and are toxic to pets, though the cooked tubers are fine for people; store them somewhere cool and dark to stop them greening.",
+    "careNotes": "Keep the soil evenly moist while the plants flower and the tubers bulk up underneath. Mound soil over the developing tubers to keep light off them, and ease off water as the tops die back before harvest.",
+    "inatTaxonId": 53858,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "spinacia-oleracea",
+    "latinName": "Spinacia oleracea",
+    "commonNames": [
+      "Spinach",
+      "Garden spinach",
+      "True spinach"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 42,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A cool-season green that wants steady moisture and mild weather. It bolts quickly once the days turn hot, so keep it watered and harvest young leaves promptly.",
+    "inatTaxonId": 84092,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "stevia-rebaudiana",
+    "latinName": "Stevia rebaudiana",
+    "commonNames": [
+      "Stevia",
+      "Sweetleaf",
+      "Sugarleaf"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 38,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A tender perennial grown for its intensely sweet leaves; keep the soil evenly moist, as it dislikes drying out completely, and give it full sun. Pinch the tips to keep it bushy and harvest before it flowers for the sweetest leaves.",
+    "inatTaxonId": 320730,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "zea-mays-var-saccharata",
+    "latinName": "Zea mays var. saccharata",
+    "commonNames": [
+      "Sweet corn",
+      "Corn",
+      "Sweetcorn",
+      "Maize"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 40,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Thirstiest as it tassels and the ears fill, so water deeply and evenly through that stretch. Plant it in a block rather than a single row so the wind can pollinate the ears well.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  }
+]

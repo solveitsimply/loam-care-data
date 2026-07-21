@@ -1,0 +1,2358 @@
+[
+  {
+    "id": "aechmea-fasciata",
+    "latinName": "Aechmea fasciata",
+    "commonNames": [
+      "Urn plant",
+      "Silver vase plant",
+      "Aechmea"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "The leaf edges are finely toothed — handle it by the base and set it back from where people brush past.",
+    "careNotes": "Water into the central cup and let the mix dry between top-ups, giving it bright light to keep the silvery banding strong. Refresh the cup now and then so the water stays sweet.",
+    "inatTaxonId": 416202,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "alocasia-baginda-dragon-scale",
+    "latinName": "Alocasia baginda 'Dragon Scale'",
+    "commonNames": [
+      "Dragon scale alocasia",
+      "Dragon scale"
+    ],
+    "category": "tropical",
+    "bandLowPct": 33,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": "Contains calcium oxalates — the sap is a strong irritant, so keep it well away from pets and children.",
+    "careNotes": "The textured, scaly leaves look almost reptilian and want bright indirect light and humid air. Water when the top of the mix begins to dry; like other jewel alocasias it resents staying wet.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "alocasia-macrorrhizos-stingray",
+    "latinName": "Alocasia macrorrhizos 'Stingray'",
+    "commonNames": [
+      "Stingray alocasia"
+    ],
+    "category": "tropical",
+    "bandLowPct": 35,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": "Contains calcium oxalates — the sap is a strong irritant, so keep it away from pets and small children.",
+    "careNotes": "Named for leaves shaped like a stingray, tail and all, on lightly striped stems. It likes warmth, bright indirect light, and evenly moist mix — ease off the water if it slows down over winter.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "alocasia-micholitziana-frydek",
+    "latinName": "Alocasia micholitziana 'Frydek'",
+    "commonNames": [
+      "Green velvet alocasia",
+      "Frydek alocasia"
+    ],
+    "category": "tropical",
+    "bandLowPct": 35,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": "Contains calcium oxalates — the sap is a strong mouth and skin irritant, so keep it away from pets and small children.",
+    "careNotes": "Deep velvety leaves with bright white veins that want warmth, humidity, and bright indirect light out of direct sun. Keep the mix evenly moist; it may pause over winter, which is perfectly normal.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "alocasia-reginula-black-velvet",
+    "latinName": "Alocasia reginula 'Black Velvet'",
+    "commonNames": [
+      "Black velvet alocasia",
+      "Little queen alocasia"
+    ],
+    "category": "tropical",
+    "bandLowPct": 33,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": "Contains calcium oxalates — the sap can irritate skin and mouth, so keep it away from pets and children.",
+    "careNotes": "A small jewel alocasia with almost black, velvety leaves and silver veins, happiest in humid air and bright indirect light. Let the top of the mix dry slightly before watering, since its roots are quick to rot if kept sodden.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "alocasia-zebrina",
+    "latinName": "Alocasia zebrina",
+    "commonNames": [
+      "Zebra alocasia",
+      "Tiger alocasia"
+    ],
+    "category": "tropical",
+    "bandLowPct": 33,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": "Contains calcium oxalates — the sap is a strong irritant, so keep it away from pets and children.",
+    "careNotes": "Grown for its striking zebra-striped stems and arrow-shaped leaves, it wants warmth and bright indirect light. Keep the mix evenly moist but never soggy — wet feet and cold draughts are the usual causes of a sulk.",
+    "inatTaxonId": 243722,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "anthurium-clarinervium",
+    "latinName": "Anthurium clarinervium",
+    "commonNames": [
+      "Velvet cardboard anthurium",
+      "Velvet anthurium",
+      "Anthurium"
+    ],
+    "category": "tropical",
+    "bandLowPct": 33,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": "Contains calcium oxalates — best kept out of reach of curious pets and small children.",
+    "careNotes": "Grown for its velvety, pale-veined leaves: keep the chunky mix lightly and evenly moist, letting just the surface dry between waterings. It wants warmth and humid air, and an open, free-draining mix keeps the roots content.",
+    "inatTaxonId": 276466,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "araucaria-heterophylla",
+    "latinName": "Araucaria heterophylla",
+    "commonNames": [
+      "Norfolk Island pine",
+      "Norfolk pine",
+      "Star pine"
+    ],
+    "category": "tropical",
+    "bandLowPct": 34,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "The sap can be irritating and the foliage is best not eaten — an easy plant to site out of a curious pet's reach.",
+    "careNotes": "Keep the mix evenly, lightly moist and give it the brightest spot you can, since thin, sparse growth is its way of asking for more light. It prefers not to dry out fully and appreciates a little humidity in a dry room.",
+    "inatTaxonId": 127890,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "aspidistra-elatior",
+    "latinName": "Aspidistra elatior",
+    "commonNames": [
+      "Cast iron plant",
+      "Bar-room plant",
+      "Aspidistra"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "low",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "About as undemanding as houseplants come: it copes with low light and an irregular schedule, wanting water only once the top inch or two has dried. Wipe the broad leaves occasionally so they keep their deep-green shine.",
+    "inatTaxonId": 125396,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "begonia-lucerna",
+    "latinName": "Begonia 'Lucerna'",
+    "commonNames": [
+      "Angel wing begonia",
+      "Cane begonia",
+      "Spotted angel wing",
+      "Begonia"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains soluble oxalates, most concentrated below the soil — best kept out of reach of curious pets.",
+    "careNotes": "A forgiving cane begonia: let the top of the mix dry before watering, since it stores some water in its stems and dislikes staying wet. Bright light and an occasional pinch bring more of the dangling flower clusters.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "begonia-maculata-wightii",
+    "latinName": "Begonia maculata 'Wightii'",
+    "commonNames": [
+      "Polka dot begonia",
+      "Spotted begonia",
+      "Trout begonia",
+      "Angel wing begonia"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": "Contains soluble oxalates, mostly in the roots and stems — worth keeping away from nibbling pets.",
+    "careNotes": "Water when the top inch or two of mix dries, keeping the silver-spotted leaves themselves dry, and give it bright, indirect light. It grows tall on cane stems, so a light stake and the odd prune keep it upright and bushy.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "begonia-rex-cultorum",
+    "latinName": "Begonia rex-cultorum",
+    "commonNames": [
+      "Rex begonia",
+      "Painted-leaf begonia",
+      "Fancy-leaf begonia",
+      "Begonia"
+    ],
+    "category": "tropical",
+    "bandLowPct": 33,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": "Contains soluble oxalates, most concentrated in the underground parts — best kept out of reach of pets that like to dig or chew.",
+    "careNotes": "Grown for its foliage: bright, indirect light keeps the colours vivid, and water when the top inch of mix dries, keeping the leaves and crown dry. It enjoys humid air but resents soggy roots, so a free-draining mix does much of the work.",
+    "inatTaxonId": 533390,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "callisia-repens",
+    "latinName": "Callisia repens",
+    "commonNames": [
+      "Turtle vine",
+      "Creeping inch plant",
+      "Chain plant"
+    ],
+    "category": "tropical",
+    "bandLowPct": 34,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "The sap can irritate skin — consider gloves when trimming and keep cuttings away from curious pets.",
+    "careNotes": "A tiny-leaved, fast-spreading trailer that fills a pot quickly and takes on colour in bright light. Keep the mix lightly moist, trim whenever it outgrows its spot, and press the cut pieces back in to thicken it.",
+    "inatTaxonId": 159681,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "chamaedorea-cataractarum",
+    "latinName": "Chamaedorea cataractarum",
+    "commonNames": [
+      "Cat palm",
+      "Cascade palm",
+      "Cataract palm"
+    ],
+    "category": "tropical",
+    "bandLowPct": 36,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "A clumping palm from stream edges that likes its mix kept evenly moist and doesn't want to dry out fully. Medium to bright indirect light and humid air keep the fronds lush.",
+    "inatTaxonId": 206170,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "chamaedorea-seifrizii",
+    "latinName": "Chamaedorea seifrizii",
+    "commonNames": [
+      "Bamboo palm",
+      "Reed palm"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "An easygoing clumping palm for medium light: keep the mix lightly moist, letting the surface dry between waterings. A little humidity helps keep the frond tips from browning.",
+    "inatTaxonId": 160385,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "codiaeum-variegatum",
+    "latinName": "Codiaeum variegatum",
+    "commonNames": [
+      "Croton",
+      "Garden croton",
+      "Variegated croton"
+    ],
+    "category": "tropical",
+    "bandLowPct": 33,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": "The milky sap can irritate skin and is listed as toxic to cats and dogs — wash your hands after pruning.",
+    "careNotes": "Bright light keeps the leaves boldly coloured, and plain green growth is its way of asking for more. Keep the mix evenly moist in warmth and avoid cold draughts, which can bring on a sulky leaf drop.",
+    "inatTaxonId": 127387,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "dischidia-nummularia",
+    "latinName": "Dischidia nummularia",
+    "commonNames": [
+      "String of nickels",
+      "String-of-nickels",
+      "Button orchid"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "An epiphyte with trailing chains of small, coin-like leaves that enjoys bright, indirect light, humid air, and a loose, fast-draining mix. Let the surface dry between waterings and keep it away from cold draughts.",
+    "inatTaxonId": 372044,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "dracaena-fragrans-janet-craig",
+    "latinName": "Dracaena fragrans 'Janet Craig'",
+    "commonNames": [
+      "Janet Craig dracaena",
+      "Janet Craig"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "low",
+    "humidity": "average",
+    "toxicityNote": "Contains saponins — best kept away from cats and dogs that like to nibble.",
+    "careNotes": "One of the easiest plants for a low-light corner: let the top third of the mix dry, then water, and ease off in the cooler months. Filtered water helps keep the deep-green leaves from browning at the tips.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "dracaena-fragrans-lemon-lime",
+    "latinName": "Dracaena fragrans 'Lemon Lime'",
+    "commonNames": [
+      "Lemon Lime dracaena",
+      "Lemon-lime dracaena",
+      "Striped dracaena"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "Contains saponins — best kept away from cats and dogs that like to nibble.",
+    "careNotes": "Bright, indirect light keeps the lime-and-green stripes vivid; let the top of the mix dry between drinks. It copes with a shadier corner, just with softer colour.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "dracaena-fragrans-massangeana",
+    "latinName": "Dracaena fragrans 'Massangeana'",
+    "commonNames": [
+      "Corn plant",
+      "Mass cane",
+      "Corn plant dracaena"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "Contains saponins — best kept away from cats and dogs that like to nibble.",
+    "careNotes": "Let the top third of the mix dry before watering, and keep it out of harsh direct sun that can bleach the striped leaves. Filtered or rainwater helps head off browning tips.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "dracaena-marginata",
+    "latinName": "Dracaena marginata",
+    "commonNames": [
+      "Dragon tree",
+      "Madagascar dragon tree",
+      "Red-edged dracaena"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 36,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "Contains saponins — best kept away from cats and dogs that like to nibble.",
+    "careNotes": "Very forgiving — let much of the mix dry, then water, easing right off in winter. Browning leaf tips usually point to minerals in tap water, so filtered or rainwater keeps it happiest.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "dracaena-reflexa-song-of-india",
+    "latinName": "Dracaena reflexa 'Song of India'",
+    "commonNames": [
+      "Song of India",
+      "Pleomele"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains saponins — best kept away from cats and dogs that like to nibble.",
+    "careNotes": "The gold-edged leaves hold their colour best in bright, indirect light. Let the top of the mix dry between waterings and go easy through winter.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "dracaena-sanderiana",
+    "latinName": "Dracaena sanderiana",
+    "commonNames": [
+      "Lucky bamboo",
+      "Ribbon plant",
+      "Ribbon dracaena"
+    ],
+    "category": "tropical",
+    "bandLowPct": 36,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "A true dracaena rather than bamboo; it contains saponins, so it is best kept away from nibbling cats and dogs.",
+    "careNotes": "Happiest kept evenly moist, whether in mix or grown in water with the roots always covered and refreshed every week or two. Filtered or rainwater avoids the tip-browning tap water can cause, and it likes bright light out of hot sun.",
+    "inatTaxonId": 800897,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "dypsis-lutescens",
+    "latinName": "Dypsis lutescens",
+    "commonNames": [
+      "Areca palm",
+      "Butterfly palm",
+      "Golden cane palm"
+    ],
+    "category": "tropical",
+    "bandLowPct": 35,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "Keep the mix lightly and evenly moist — not soggy, but never bone dry. Bright light and a little extra humidity keep the feathery fronds full and green right to the tips.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "epipremnum-aureum-manjula",
+    "latinName": "Epipremnum aureum 'Manjula'",
+    "commonNames": [
+      "Manjula pothos",
+      "Happy Leaf pothos"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — best kept out of reach of nibbling pets and children.",
+    "careNotes": "Wavy, cream-splashed leaves that each look a little different, with bright indirect light keeping the variegation lively. Let the top third of the mix dry between waterings and it stays easygoing.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "epipremnum-aureum-marble-queen",
+    "latinName": "Epipremnum aureum 'Marble Queen'",
+    "commonNames": [
+      "Marble Queen pothos",
+      "Marble queen",
+      "Variegated pothos"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — best kept out of reach of nibbling cats, dogs, and children.",
+    "careNotes": "The heavy cream-and-green marbling leaves less chlorophyll to work with, so give it brighter indirect light than a plain green pothos and water when the top third of the mix dries. If new leaves come in mostly green, the spot is a little too dim.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "epipremnum-aureum-n-joy",
+    "latinName": "Epipremnum aureum 'N-Joy'",
+    "commonNames": [
+      "N-Joy pothos",
+      "NJoy pothos"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — best kept away from curious cats, dogs, and children.",
+    "careNotes": "A compact, slow pothos with crisp white-and-green patches — give it bright indirect light to hold the variegation and water when the top third of the mix dries. Its smaller leaves store less water, so check it a touch more often than a full-sized pothos.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "epipremnum-aureum-neon",
+    "latinName": "Epipremnum aureum 'Neon'",
+    "commonNames": [
+      "Neon pothos",
+      "Neon golden pothos"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — keep it out of reach of pets and small children who might chew it.",
+    "careNotes": "The chartreuse leaves glow brightest in medium to bright indirect light; deep shade dulls them and harsh sun bleaches them. Water when the top third of the mix dries and trim any leggy runners to keep it full.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "epipremnum-aureum-pearls-and-jade",
+    "latinName": "Epipremnum aureum 'Pearls and Jade'",
+    "commonNames": [
+      "Pearls and Jade pothos",
+      "Pearls & Jade pothos"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — keep it out of reach of pets and small children.",
+    "careNotes": "The speckled white margins stay crispest in bright indirect light, and the small leaves let the mix dry fairly quickly — water when the top third is dry. It grows slowly, so it rarely needs more than an occasional light trim.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "epipremnum-aureum-snow-queen",
+    "latinName": "Epipremnum aureum 'Snow Queen'",
+    "commonNames": [
+      "Snow Queen pothos",
+      "Snow queen"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — keep it away from pets and small children who might chew the leaves.",
+    "careNotes": "Even whiter than Marble Queen, so it leans on your light rather than its own chlorophyll — the brighter the indirect light, the more white it can carry. Water when the top third of the mix dries and expect a leisurely pace of growth.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "epipremnum-pinnatum-cebu-blue",
+    "latinName": "Epipremnum pinnatum 'Cebu Blue'",
+    "commonNames": [
+      "Cebu Blue pothos",
+      "Cebu Blue",
+      "Blue pothos"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — best kept out of reach of curious cats, dogs, and children.",
+    "careNotes": "The silvery-blue leaves are its charm; give it bright indirect light and a pole to climb if you'd like larger, more textured foliage. Water when the top third of the mix dries — it is every bit as forgiving as a golden pothos.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "ficus-benghalensis",
+    "latinName": "Ficus benghalensis",
+    "commonNames": [
+      "Ficus Audrey",
+      "Audrey",
+      "Banyan fig",
+      "Bengal fig"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Like other figs, it bleeds a milky sap that can irritate skin and is best not swallowed — tidy up any trimmings and wash your hands after pruning.",
+    "careNotes": "Bright, indirect light and a drink once the top few centimetres of mix dry suit it well. Wipe the big, soft, pale-veined leaves now and then so they stay dust-free and can catch the light.",
+    "inatTaxonId": 54880,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "ficus-benjamina",
+    "latinName": "Ficus benjamina",
+    "commonNames": [
+      "Weeping fig",
+      "Benjamin fig",
+      "Ficus tree"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Its milky sap can irritate skin and is best not eaten — wear gloves if it weeps when pruned, and keep cuttings away from nibbling pets.",
+    "careNotes": "Give it a bright, steady spot and let the top inch or two of mix dry before watering. It dislikes being moved — a change in light, a draft, or a dry spell often brings a flush of dropped leaves, which it regrows once it settles.",
+    "inatTaxonId": 50996,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "ficus-maclellandii-alii",
+    "latinName": "Ficus maclellandii 'Alii'",
+    "commonNames": [
+      "Alii ficus",
+      "Banana-leaf fig",
+      "Long-leaf fig"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Its milky sap can irritate skin and is best not eaten — wear gloves if it weeps when trimmed, and clear away cuttings.",
+    "careNotes": "Its slender, willowy leaves make it one of the calmer figs about dropping foliage when nudged. Give bright light and water once the top inch or two of mix dries.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "ficus-microcarpa",
+    "latinName": "Ficus microcarpa",
+    "commonNames": [
+      "Ginseng ficus",
+      "Indian laurel fig",
+      "Chinese banyan"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Like other figs, it bleeds a milky sap that can irritate skin and is best not swallowed — wash your hands after any pruning.",
+    "careNotes": "Often sold as a shallow-potted bonsai that dries quickly, so check it often and water once the surface feels dry. It enjoys bright light and takes a trim well to hold its shape.",
+    "inatTaxonId": 54982,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "ficus-triangularis",
+    "latinName": "Ficus triangularis",
+    "commonNames": [
+      "Triangle-leaf fig",
+      "Triangle fig"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Its milky sap can irritate skin and is best not eaten — wear gloves when pruning and keep cuttings out of a pet's reach.",
+    "careNotes": "Bright light keeps the little triangular leaves densely set along the stems; let the top of the mix dry between waterings. Steadier light and warmth mean fewer dropped leaves.",
+    "inatTaxonId": 346406,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "guzmania-lingulata",
+    "latinName": "Guzmania lingulata",
+    "commonNames": [
+      "Scarlet star",
+      "Guzmania",
+      "Vase plant"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "Keep a little water in the central cup and let the potting mix stay only lightly moist, since the roots are mainly for anchorage. The colourful bract lasts for months; the rosette that flowered slowly gives way to offsets you can grow on.",
+    "inatTaxonId": 276734,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "hedera-helix",
+    "latinName": "Hedera helix",
+    "commonNames": [
+      "English ivy",
+      "Common ivy"
+    ],
+    "category": "tropical",
+    "bandLowPct": 34,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "All parts are toxic if eaten, and the sap can irritate skin — best kept out of reach of pets and children, and wash your hands after pruning.",
+    "careNotes": "Indoors it prefers cooler spots, medium light, and a mix kept lightly moist but never soggy — let the top inch dry, then water. Trim to shape and rinse the leaves occasionally to discourage the spider mites that favour dry, warm air.",
+    "inatTaxonId": 55882,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "howea-forsteriana",
+    "latinName": "Howea forsteriana",
+    "commonNames": [
+      "Kentia palm",
+      "Paradise palm",
+      "Thatch palm"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "An elegant, unfussy, slow-growing palm that copes with medium light and the odd missed watering. Let the top inch or two of mix dry, then water, and it quietly gets on with things.",
+    "inatTaxonId": 135400,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "hoya-australis",
+    "latinName": "Hoya australis",
+    "commonNames": [
+      "Common wax flower",
+      "Porcelain flower",
+      "Honey plant"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A fast, easy climber with round, glossy leaves and honey-scented flowers. Its leaves store water, so let the top of the mix dry between drinks, and give it bright light and something to twine around.",
+    "inatTaxonId": 348419,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "hoya-kerrii",
+    "latinName": "Hoya kerrii",
+    "commonNames": [
+      "Sweetheart hoya",
+      "Valentine hoya"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 36,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Often sold as a single rooted leaf, which stays a charming heart for years until it is given stem to vine. The thick leaves store water, so let the mix dry out fully between waterings and keep it in bright light.",
+    "inatTaxonId": 426893,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "hoya-linearis",
+    "latinName": "Hoya linearis",
+    "commonNames": [
+      "Linear-leaf hoya",
+      "String-bean hoya",
+      "Fuzzy wax vine"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "Unlike its stiff-leaved cousins, its soft, fringed leaves dislike drying out completely, so keep the mix lightly moist and the air on the humid side. Bright, indirect light and good airflow suit its cascading stems.",
+    "inatTaxonId": 764109,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "hoya-obovata",
+    "latinName": "Hoya obovata",
+    "commonNames": [
+      "Round-leaf hoya",
+      "Spoon-leaf wax vine"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 36,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Thick, near-round leaves flecked with silver make this one of the more forgiving hoyas. Let the mix dry out well between waterings and give it bright light; flowers tend to come only once it is settled and a little pot-bound.",
+    "inatTaxonId": 547964,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "hoya-pubicalyx",
+    "latinName": "Hoya pubicalyx",
+    "commonNames": [
+      "Wax vine",
+      "Splash hoya",
+      "Porcelain flower"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A vigorous wax vine with speckled leaves and clusters of scented, star-shaped flowers. Let the top of the mix dry between waterings, give it bright light, and leave the bare flower spurs in place — next year's blooms form from the very same stubs.",
+    "inatTaxonId": 343822,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "monstera-adansonii",
+    "latinName": "Monstera adansonii",
+    "commonNames": [
+      "Swiss cheese vine",
+      "Monkey mask",
+      "Five holes plant"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — best kept out of reach of curious pets and children.",
+    "careNotes": "The lacy holes develop as it matures, especially in bright indirect light with something to climb. Keep the mix lightly moist and let the top inch dry before watering again; it enjoys humidity but tolerates an average room.",
+    "inatTaxonId": 206267,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "monstera-siltepecana",
+    "latinName": "Monstera siltepecana",
+    "commonNames": [
+      "Silver monstera",
+      "Silver leaf monstera"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — keep it away from pets and small children who might chew it.",
+    "careNotes": "Its young leaves wear a silvery-blue sheen that deepens to green as the plant climbs and matures. Give it bright indirect light and let the top third of the mix dry between waterings — it is more drought-tolerant than most of its relatives.",
+    "inatTaxonId": 283768,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "neoregelia-carolinae",
+    "latinName": "Neoregelia carolinae",
+    "commonNames": [
+      "Blushing bromeliad",
+      "Neoregelia",
+      "Heart of flame"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Keep the central cup topped up with fresh water and the mix barely moist, and give it bright light so the heart flushes red. In dimmer spots the colour fades to plain green, which is simply a nudge toward more light.",
+    "inatTaxonId": 327355,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "oncidium-sphacelatum",
+    "latinName": "Oncidium sphacelatum",
+    "commonNames": [
+      "Dancing lady orchid",
+      "Golden shower orchid",
+      "Oncidium"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Water when the bark mix is nearly dry but don't let the slim pseudobulbs shrivel, and give it bright, indirect light. Good airflow and a thorough soak at each watering suit it better than frequent sips.",
+    "inatTaxonId": 276968,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "oxalis-triangularis",
+    "latinName": "Oxalis triangularis",
+    "commonNames": [
+      "Purple shamrock",
+      "False shamrock",
+      "Love plant",
+      "Oxalis"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "The leaves contain soluble oxalates — best kept out of reach of pets and children who might chew them.",
+    "careNotes": "The triangular leaves fold down at night and open by day, which is simply its rhythm. Let the top of the mix dry between waterings; if it fades back, it is only resting and will return from the small bulbs after a short, drier spell.",
+    "inatTaxonId": 327754,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "pellaea-rotundifolia",
+    "latinName": "Pellaea rotundifolia",
+    "commonNames": [
+      "Button fern",
+      "Roundleaf fern",
+      "Pellaea"
+    ],
+    "category": "tropical",
+    "bandLowPct": 33,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Unlike thirstier ferns, the button fern likes the surface to dry slightly between waterings and resents soggy soil. Give it medium, indirect light and ordinary room humidity, and let the round, leathery leaflets trail over the pot.",
+    "inatTaxonId": 198915,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "peperomia-argyreia",
+    "latinName": "Peperomia argyreia",
+    "commonNames": [
+      "Watermelon peperomia",
+      "Watermelon begonia"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Its fleshy leaves and stems hold water, so let the top of the mix dry before watering and pour at the base to keep the crown dry. Medium to bright indirect light keeps the silver markings bold, while hot direct sun can bleach them.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "peperomia-caperata-emerald-ripple",
+    "latinName": "Peperomia caperata 'Emerald Ripple'",
+    "commonNames": [
+      "Emerald ripple peperomia",
+      "Ripple peperomia"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "The deeply puckered leaves rise from a compact crown that holds moisture, so let the top of the mix dry and avoid leaving it soggy. Water around the base rather than over the centre to keep the crown sound.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "peperomia-caperata-rosso",
+    "latinName": "Peperomia caperata 'Rosso'",
+    "commonNames": [
+      "Rosso peperomia",
+      "Red ripple peperomia"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "The corrugated leaves and deep-red undersides sit on a compact crown that holds moisture, so let the top of the mix dry before watering and pour at the base. Bright, indirect light brings out the best colour.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "peperomia-prostrata",
+    "latinName": "Peperomia prostrata",
+    "commonNames": [
+      "String of turtles",
+      "String-of-turtles"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 36,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A delicate trailer whose small, patterned leaves store a little water, so let the top of the mix dry between drinks and keep it in a snug pot. Bright, indirect light keeps the leaves close-set and their turtle-shell markings clear.",
+    "inatTaxonId": 431436,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "peperomia-tetraphylla-hope",
+    "latinName": "Peperomia tetraphylla 'Hope'",
+    "commonNames": [
+      "Hope peperomia",
+      "Trailing jade peperomia",
+      "Acorn peperomia"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 34,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "The plump, coin-shaped leaves are grouped in fours and store water like a small succulent, so let the mix dry out well between waterings. Give it bright light and let the stems trail, or trim them now and then to keep it full.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "phalaenopsis-amabilis",
+    "latinName": "Phalaenopsis amabilis",
+    "commonNames": [
+      "Moth orchid",
+      "Phalaenopsis",
+      "Moon orchid"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Grown in bark rather than soil, it likes to approach dryness between waterings; water thoroughly, then let it drain fully so the roots get air. Medium, indirect light and a rest after flowering set it up to rebloom.",
+    "inatTaxonId": 1126989,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-billietiae",
+    "latinName": "Philodendron billietiae",
+    "commonNames": [
+      "Billietiae philodendron",
+      "Orange-stem philodendron"
+    ],
+    "category": "tropical",
+    "bandLowPct": 33,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": "Contains calcium oxalates — keep it out of reach of pets and small children who might chew it.",
+    "careNotes": "Long, wavy-edged leaves ride on striking orange petioles, best shown off climbing a pole. Let the top of the mix dry slightly between waterings and keep the air warm and humid.",
+    "inatTaxonId": 703437,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-birkin",
+    "latinName": "Philodendron 'Birkin'",
+    "commonNames": [
+      "Birkin philodendron",
+      "White Wave philodendron"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — a spot up out of reach of pets and children suits it best.",
+    "careNotes": "Water when the top couple of centimetres dry out and give it steady, bright, indirect light to keep the white pinstripes crisp. The odd all-green or all-white leaf is normal — pinch it off if you prefer a tidy, even look.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-erubescens",
+    "latinName": "Philodendron erubescens",
+    "commonNames": [
+      "Blushing philodendron",
+      "Red-leaf philodendron"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — best kept where browsing pets and children can't chew the leaves.",
+    "careNotes": "A vigorous climber with wine-red stems and a reddish flush beneath each leaf; a pole keeps it upright and full. Water when the top of the mix dries and give it bright, indirect light.",
+    "inatTaxonId": 327366,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-erubescens-pink-princess",
+    "latinName": "Philodendron erubescens 'Pink Princess'",
+    "commonNames": [
+      "Pink Princess philodendron",
+      "Pink Princess"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Like other philodendrons, it holds calcium oxalate crystals; keep it away from pets and children who might chew.",
+    "careNotes": "Bright, indirect light is what draws out the pink flecks; too little and new leaves come in plain green. Water when the top of the mix dries, and prune back to a pink-marked node if you want to encourage more variegation.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-florida-ghost",
+    "latinName": "Philodendron 'Florida Ghost'",
+    "commonNames": [
+      "Florida Ghost philodendron"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalate crystals — site it out of reach of curious pets and small children.",
+    "careNotes": "Named for its pale, ghostly new leaves that ripen from cream to deep green. Give it a pole to climb, water when the top of the mix dries, and keep it in bright, indirect light.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-gloriosum",
+    "latinName": "Philodendron gloriosum",
+    "commonNames": [
+      "Gloriosum philodendron",
+      "Crawling philodendron"
+    ],
+    "category": "tropical",
+    "bandLowPct": 34,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": "Contains calcium oxalates — keep it out of reach of pets and small children who might nibble it.",
+    "careNotes": "A crawling, velvet-leaved type grown in a wide, shallow pot so its rhizome can travel along the surface. Keep the mix lightly moist but never soggy, and leave the creeping rhizome sitting on top rather than buried.",
+    "inatTaxonId": 533391,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-hastatum-silver-sword",
+    "latinName": "Philodendron hastatum 'Silver Sword'",
+    "commonNames": [
+      "Silver Sword philodendron",
+      "Silver Sword"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalate crystals — best kept away from pets and small children inclined to nibble.",
+    "careNotes": "A climber with arrow-shaped, silvery-blue leaves that grow larger and more sword-like as it scales a moss pole. Let the top of the mix dry between waterings and give it bright, indirect light.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-hederaceum-brasil",
+    "latinName": "Philodendron hederaceum 'Brasil'",
+    "commonNames": [
+      "Brasil philodendron",
+      "Brazil heartleaf philodendron",
+      "Variegated heartleaf philodendron"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalate crystals — keep it out of reach of pets and small children who might chew the leaves.",
+    "careNotes": "Water once the top inch of mix dries, then let it trail from a shelf or climb a pole, whichever suits the spot. The lime-and-green stripe stays boldest in bright, indirect light and drifts toward plain green in a dim corner.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-hederaceum-lemon-lime",
+    "latinName": "Philodendron hederaceum 'Lemon Lime'",
+    "commonNames": [
+      "Lemon Lime philodendron",
+      "Neon heartleaf philodendron",
+      "Golden heartleaf philodendron"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalate crystals — keep it away from pets and small children who might chew the leaves.",
+    "careNotes": "The same easygoing trailing habit as the heartleaf, dressed in bright chartreuse. Water when the top of the mix dries; the colour reads most vivid in bright, indirect light and greens up in shade.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-hederaceum-var-micans",
+    "latinName": "Philodendron hederaceum var. micans",
+    "commonNames": [
+      "Velvet-leaf philodendron",
+      "Micans",
+      "Velvet heartleaf philodendron"
+    ],
+    "category": "tropical",
+    "bandLowPct": 33,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "Like other philodendrons, its sap holds calcium oxalate crystals; site it away from nibbling pets and curious children.",
+    "careNotes": "Let the top of the mix dry between drinks; the trailing stems root readily wherever they touch damp soil. Its coppery, velvet new leaves deepen to green, and the richest colour comes in gentle, indirect light.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-imperial-green",
+    "latinName": "Philodendron 'Imperial Green'",
+    "commonNames": [
+      "Imperial Green philodendron"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalate crystals — best kept away from pets and small children inclined to nibble.",
+    "careNotes": "A compact, self-heading plant with broad, glossy green leaves that copes with ordinary room light. Let the top of the pot dry before watering, and wipe the leaves now and then to keep them shining.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-imperial-red",
+    "latinName": "Philodendron 'Imperial Red'",
+    "commonNames": [
+      "Imperial Red philodendron"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalate crystals — keep it out of reach of curious pets and children.",
+    "careNotes": "A glossy, self-heading hybrid whose new leaves open deep red before settling to dark green. Let the top of the pot dry between waterings and give it medium to bright, indirect light.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-melanochrysum",
+    "latinName": "Philodendron melanochrysum",
+    "commonNames": [
+      "Black gold philodendron",
+      "Melano philodendron"
+    ],
+    "category": "tropical",
+    "bandLowPct": 35,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": "The sap carries calcium oxalate crystals, so wear gloves when pruning and keep it clear of pets and children.",
+    "careNotes": "A velvet-leaved climber whose dark, elongated leaves lengthen dramatically up a moss pole. It likes warmth, humidity, and a chunky mix kept lightly moist — never sitting wet, never bone dry.",
+    "inatTaxonId": 732706,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-moonlight",
+    "latinName": "Philodendron 'Moonlight'",
+    "commonNames": [
+      "Moonlight philodendron",
+      "Moonlight"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalate crystals — site it out of reach of curious pets and small children.",
+    "careNotes": "A clumping hybrid whose neon-lime new leaves mature to a deeper green. Let the top of the mix dry between waterings and give it bright, indirect light to keep that glow.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-prince-of-orange",
+    "latinName": "Philodendron 'Prince of Orange'",
+    "commonNames": [
+      "Prince of Orange philodendron",
+      "Prince of Orange"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Leaves and stems contain calcium oxalate crystals — keep them away from pets and small children who like to chew.",
+    "careNotes": "A self-heading grower that likes its mix to dry on top before the next drink. New leaves unfurl coppery-orange and settle to green, and bright, indirect light keeps that colour coming.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-rojo-congo",
+    "latinName": "Philodendron 'Rojo Congo'",
+    "commonNames": [
+      "Rojo Congo philodendron",
+      "Red Congo philodendron"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalate crystals — keep it out of reach of pets and small children who might chew the leaves.",
+    "careNotes": "A sturdy, self-heading plant with burgundy new leaves and red petioles. Water once the top of the pot dries; it tolerates medium light but colours up best somewhere bright and indirect.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-squamiferum",
+    "latinName": "Philodendron squamiferum",
+    "commonNames": [
+      "Red-bristle philodendron",
+      "Hairy philodendron"
+    ],
+    "category": "tropical",
+    "bandLowPct": 33,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": "Like other philodendrons, its sap holds calcium oxalate crystals; keep it clear of nibbling pets and children.",
+    "careNotes": "Best known for its fuzzy red petioles and oak-leaf-shaped foliage; give it a pole to climb for larger leaves. Let the top of the mix dry a little between drinks and keep the air on the humid side.",
+    "inatTaxonId": 480544,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-verrucosum",
+    "latinName": "Philodendron verrucosum",
+    "commonNames": [
+      "Ecuador philodendron",
+      "Verrucosum"
+    ],
+    "category": "tropical",
+    "bandLowPct": 35,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": "Contains calcium oxalates — a spot out of reach of pets and small children suits it best.",
+    "careNotes": "One of the more demanding velvet-leaved climbers: it likes warmth, high humidity, and a chunky mix kept lightly moist. Shield the leaves from direct sun, which scorches their soft, iridescent surface.",
+    "inatTaxonId": 543397,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-white-princess",
+    "latinName": "Philodendron 'White Princess'",
+    "commonNames": [
+      "White Princess philodendron"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Like other philodendrons, it holds calcium oxalate crystals; keep it away from pets and children who might nibble.",
+    "careNotes": "Bright, indirect light keeps the white variegation coming; the whitest leaves have less green to fuel them, so a little patience pays off. Water when the top of the mix dries and avoid letting it stay soggy.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "phlebodium-aureum",
+    "latinName": "Phlebodium aureum",
+    "commonNames": [
+      "Blue star fern",
+      "Golden polypody",
+      "Phlebodium"
+    ],
+    "category": "tropical",
+    "bandLowPct": 34,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "The powdery blue-green fronds tolerate ordinary room air better than most ferns, and the fuzzy rhizomes prefer to dry a little between waterings. Give it medium, indirect light and water once the top of the mix has dried.",
+    "inatTaxonId": 127908,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "phoenix-roebelenii",
+    "latinName": "Phoenix roebelenii",
+    "commonNames": [
+      "Pygmy date palm",
+      "Dwarf date palm",
+      "Miniature date palm"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "The leaf bases carry sharp spines — take care and wear gloves when handling or repotting near the trunk.",
+    "careNotes": "Bright light and evenly moist, well-drained mix suit this small, feathery palm. Let the surface dry a touch between waterings and water more sparingly through winter.",
+    "inatTaxonId": 204744,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "pilea-cadierei",
+    "latinName": "Pilea cadierei",
+    "commonNames": [
+      "Aluminum plant",
+      "Aluminium plant",
+      "Pilea"
+    ],
+    "category": "tropical",
+    "bandLowPct": 33,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Water when the top of the mix begins to dry, keeping it lightly moist through the warm months for fresh, silver-splashed growth. A pinch now and then keeps it compact rather than straggly.",
+    "inatTaxonId": 278679,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "pilea-peperomioides",
+    "latinName": "Pilea peperomioides",
+    "commonNames": [
+      "Chinese money plant",
+      "Pancake plant",
+      "UFO plant",
+      "Missionary plant"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Round, coin-like leaves on slim stalks lean toward the light, so turn the pot regularly to keep it even. Let the top of the mix dry between waterings; it readily sends up offsets you can pot on and pass along.",
+    "inatTaxonId": 125439,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "ravenea-rivularis",
+    "latinName": "Ravenea rivularis",
+    "commonNames": [
+      "Majesty palm",
+      "Majestic palm"
+    ],
+    "category": "tropical",
+    "bandLowPct": 36,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "A thirsty palm from riverbanks, so it likes bright light and mix kept consistently moist but never waterlogged. Dry indoor air browns the frond tips, so it appreciates a more humid spot.",
+    "inatTaxonId": 341902,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "rhaphidophora-tetrasperma",
+    "latinName": "Rhaphidophora tetrasperma",
+    "commonNames": [
+      "Mini monstera",
+      "Ginny",
+      "Dwarf monstera"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — best kept out of reach of nibbling pets and children.",
+    "careNotes": "A fast climber with split leaves like a small Monstera, though it is a different plant entirely — give it a moss pole and bright indirect light. Water when the top inch or two of mix dries; it grows quickly enough to tell you when it is thirsty.",
+    "inatTaxonId": 912388,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "rhapis-excelsa",
+    "latinName": "Rhapis excelsa",
+    "commonNames": [
+      "Lady palm",
+      "Broadleaf lady palm"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Tough and slow, happy in medium light and forgiving of the occasional lapse. Let the top of the mix dry a little between waterings and ease off in winter.",
+    "inatTaxonId": 283915,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "saintpaulia-ionantha",
+    "latinName": "Saintpaulia ionantha",
+    "commonNames": [
+      "African violet",
+      "Saintpaulia"
+    ],
+    "category": "tropical",
+    "bandLowPct": 33,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Water from below or at the soil edge with room-temperature water, keeping drops off the fuzzy leaves, and let the surface dry slightly between drinks. Steady, medium light and a snug pot keep the little rosettes flowering on and off through the year.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "schefflera-arboricola",
+    "latinName": "Schefflera arboricola",
+    "commonNames": [
+      "Dwarf umbrella tree",
+      "Umbrella plant",
+      "Dwarf schefflera"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — best kept out of reach of curious pets and children.",
+    "careNotes": "Bright, indirect light keeps it bushy rather than leggy; let the top inch or two of mix dry before watering. A leaning, stretching plant is usually just asking for more light.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "scindapsus-pictus",
+    "latinName": "Scindapsus pictus",
+    "commonNames": [
+      "Satin pothos",
+      "Silver satin",
+      "Silk pothos"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — keep it out of reach of pets and small children.",
+    "careNotes": "The matte leaves flecked with silver keep their sheen best in bright indirect light. Let the top third of the mix dry between waterings — it holds a little water in its leaves and dislikes staying wet.",
+    "inatTaxonId": 346616,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "scindapsus-pictus-exotica",
+    "latinName": "Scindapsus pictus 'Exotica'",
+    "commonNames": [
+      "Exotica satin pothos",
+      "Exotica scindapsus"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — best kept away from nibbling cats, dogs, and children.",
+    "careNotes": "Larger leaves and broader splashes of silver than the ordinary satin pothos, and just as easy — bright indirect light draws out the most silver. Water when the top third of the mix dries; it would rather be a touch dry than soggy.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "scindapsus-treubii-moonlight",
+    "latinName": "Scindapsus treubii 'Moonlight'",
+    "commonNames": [
+      "Sterling silver scindapsus",
+      "Moonlight scindapsus",
+      "Silver moon"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — keep it out of reach of pets and small children who might chew it.",
+    "careNotes": "The thick, shimmering silver leaves cope with medium light but really shine in bright indirect. A slow grower that likes to dry out a little — water once the top third of the mix is dry.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "streptocarpus-hybridus",
+    "latinName": "Streptocarpus × hybridus",
+    "commonNames": [
+      "Cape primrose",
+      "Streptocarpus"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Easier-going than its African violet cousin: let the top third of the mix dry before watering, as the fleshy roots dislike constant wet. Bright, indirect light and removing spent flower stalks keep a long succession of blooms coming.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "syngonium-podophyllum-neon-robusta",
+    "latinName": "Syngonium podophyllum 'Neon Robusta'",
+    "commonNames": [
+      "Neon syngonium",
+      "Pink arrowhead",
+      "Neon Robusta arrowhead"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — best kept away from curious pets and children.",
+    "careNotes": "Bubblegum-pink young leaves that soften toward green with age; medium to bright indirect light keeps the colour lively without scorching. Water when the top of the mix dries, and trim leggy stems to encourage fuller growth.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "syngonium-podophyllum-pink-allusion",
+    "latinName": "Syngonium podophyllum 'Pink Allusion'",
+    "commonNames": [
+      "Pink allusion arrowhead",
+      "Pink allusion syngonium"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — keep it out of reach of pets and small children.",
+    "careNotes": "A compact arrowhead with soft green leaves veined in pink, happiest in medium to bright indirect light. Let the top of the mix dry between waterings; brighter light deepens the pink, while deep shade fades it toward plain green.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "syngonium-podophyllum-white-butterfly",
+    "latinName": "Syngonium podophyllum 'White Butterfly'",
+    "commonNames": [
+      "White butterfly arrowhead",
+      "White butterfly syngonium"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — keep it out of reach of pets and small children who might chew it.",
+    "careNotes": "The pale, arrow-shaped leaves keep their soft colour in medium to bright indirect light. Water when the top of the mix dries and pinch the trailing stems now and then to keep it bushy rather than straggly.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "tillandsia-ionantha",
+    "latinName": "Tillandsia ionantha",
+    "commonNames": [
+      "Air plant",
+      "Sky plant",
+      "Tillandsia"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Grown without soil: soak it in water for twenty minutes or so each week, shake off the excess, and let it dry fully in bright, airy light. Water trapped in the centre is the main thing to avoid, so let it drain upside down after a bath.",
+    "inatTaxonId": 141279,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "tradescantia-albiflora-nanouk",
+    "latinName": "Tradescantia albiflora 'Nanouk'",
+    "commonNames": [
+      "Nanouk inch plant",
+      "Pink wandering dude",
+      "Fantasy Venice"
+    ],
+    "category": "tropical",
+    "bandLowPct": 35,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "The sap can irritate skin — you may prefer gloves when pruning and to keep trimmings away from pets.",
+    "careNotes": "A sturdy, brightly variegated inch plant whose pink stripes stay vivid in strong, indirect light. Keep the mix lightly moist and pinch it back regularly to keep the growth dense and the colour coming.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "tradescantia-fluminensis",
+    "latinName": "Tradescantia fluminensis",
+    "commonNames": [
+      "Small-leaf spiderwort",
+      "Wandering willie",
+      "White-flowered inch plant"
+    ],
+    "category": "tropical",
+    "bandLowPct": 35,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "The sap can irritate skin — you may prefer gloves when pruning and to keep trimmings away from pets.",
+    "careNotes": "A vigorous green trailer, often edged in cream, that copes with medium light and grows quickly. Keep the mix lightly moist, pinch it back to stay bushy, and root the trimmings easily in water or straight into the pot.",
+    "inatTaxonId": 79382,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "tradescantia-zebrina",
+    "latinName": "Tradescantia zebrina",
+    "commonNames": [
+      "Wandering dude",
+      "Inch plant",
+      "Silver inch plant"
+    ],
+    "category": "tropical",
+    "bandLowPct": 35,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "The sap can irritate skin — you may prefer gloves when pruning and to keep trimmings away from pets.",
+    "careNotes": "Fast and forgiving, with purple-and-silver striped leaves that colour best in bright light. Keep the mix lightly moist while it is growing and pinch the tips often — regular trimming is what keeps it full rather than straggly.",
+    "inatTaxonId": 169883,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "vriesea-splendens",
+    "latinName": "Vriesea splendens",
+    "commonNames": [
+      "Flaming sword",
+      "Vriesea",
+      "Flaming sword bromeliad"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "Water into the cup and keep the mix lightly moist, giving it medium, indirect light and humid air. The bold flower spike lasts for months, after which the plant slowly hands over to its offsets.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  }
+]

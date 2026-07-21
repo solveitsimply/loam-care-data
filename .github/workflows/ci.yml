@@ -1,0 +1,32 @@
+name: care-data-ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build-and-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build artifacts
+        run: make build
+
+      - name: Integrity gates
+        run: make check
+
+      - name: Verify committed dist/ is up to date
+        run: |
+          if ! git diff --quiet -- dist/; then
+            echo "::error::dist/ is out of date — run 'make build' and commit the result."
+            git --no-pager diff -- dist/
+            exit 1
+          fi

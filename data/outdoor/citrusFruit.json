@@ -1,0 +1,545 @@
+[
+  {
+    "id": "acca-sellowiana",
+    "latinName": "Acca sellowiana",
+    "commonNames": [
+      "Pineapple guava",
+      "Feijoa",
+      "Guavasteen"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 25,
+    "bandHighPct": 33,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A tough, grey-leaved evergreen with edible flowers and fragrant autumn fruit. Drought-tolerant once established, though it sets and holds more fruit with steady summer water.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "annona-cherimola",
+    "latinName": "Annona cherimola",
+    "commonNames": [
+      "Cherimoya",
+      "Custard apple"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 30,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "The seeds are toxic if crushed and eaten — scoop the sweet flesh and discard the seeds.",
+    "careNotes": "Briefly deciduous and happiest in frost-free, coastal-influenced gardens. Water regularly through the growing season and hold back while it rests over winter.",
+    "inatTaxonId": 126236,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "citrus-hystrix",
+    "latinName": "Citrus hystrix",
+    "commonNames": [
+      "Makrut lime",
+      "Kaffir lime",
+      "Thai lime"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 28,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Grown mostly for its fragrant double leaves and knobbly zest; water deeply once the surface dries and keep it in a warm, sheltered spot. It takes happily to a large pot if you want to move it out of a cold snap.",
+    "inatTaxonId": 123741,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "citrus-japonica",
+    "latinName": "Citrus japonica",
+    "commonNames": [
+      "Kumquat",
+      "Nagami kumquat"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 28,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "The most compact and cold-tolerant of the citrus, and very happy in a container. Water when the top inch or two dries and feed lightly through spring and summer.",
+    "inatTaxonId": 343817,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "citrus-latifolia",
+    "latinName": "Citrus × latifolia",
+    "commonNames": [
+      "Bearss lime",
+      "Persian lime",
+      "Tahiti lime",
+      "Lime"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 28,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Give it full sun and a sharp-draining mix, watering deeply when the top inch or two dries and never leaving the roots to sit wet. A citrus feed through the warm months keeps the leaves glossy and green.",
+    "inatTaxonId": 415524,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "citrus-maxima",
+    "latinName": "Citrus maxima",
+    "commonNames": [
+      "Pummelo",
+      "Pomelo",
+      "Shaddock"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 30,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "The giant of the citrus, with a thick rind and mild, sweet segments. Water deeply and steadily as the large fruit develops, always over sharp drainage.",
+    "inatTaxonId": 54299,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "citrus-microcarpa",
+    "latinName": "Citrus × microcarpa",
+    "commonNames": [
+      "Calamondin",
+      "Calamansi",
+      "Philippine lime"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 28,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "An ornamental, heavy-cropping little citrus with sharp fruit for cooking and marmalade. Give it full sun, water when the surface dries, and it will fruit contentedly in a pot.",
+    "inatTaxonId": 708697,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "citrus-paradisi",
+    "latinName": "Citrus × paradisi",
+    "commonNames": [
+      "Grapefruit"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 30,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Wants long, hot summers to sweeten, so give it your warmest wall or open sun. Water deeply and regularly while the fruit swells, then let the top few inches dry before the next soak.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "citrus-reticulata",
+    "latinName": "Citrus reticulata",
+    "commonNames": [
+      "Mandarin",
+      "Tangerine",
+      "Satsuma",
+      "Clementine"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 28,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Easy-peel and reliably productive in a sunny, sheltered spot. Water deeply when the top couple of inches dry, easing right back through the cooler months.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "citrus-sinensis-moro",
+    "latinName": "Citrus × sinensis 'Moro'",
+    "commonNames": [
+      "Blood orange",
+      "Moro orange"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 28,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Cool winter nights are what bring out the red flush in the flesh. Water deeply on a good dry-down and feed with a citrus fertiliser while it is growing.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "citrus-tangelo",
+    "latinName": "Citrus × tangelo",
+    "commonNames": [
+      "Tangelo",
+      "Minneola",
+      "Honeybell"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 28,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A mandarin-grapefruit cross with a distinctive bell-shaped neck and juicy fruit. Give it heat and sun, deep watering on a dry-down, and shelter from cold wind.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "diospyros-kaki",
+    "latinName": "Diospyros kaki",
+    "commonNames": [
+      "Persimmon",
+      "Japanese persimmon",
+      "Kaki",
+      "Fuyu"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 28,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Deciduous, with fiery autumn colour and fruit that hangs on after the leaves drop. Deep, regular summer water helps it hold its crop rather than dropping it early.",
+    "inatTaxonId": 83468,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "eriobotrya-japonica",
+    "latinName": "Eriobotrya japonica",
+    "commonNames": [
+      "Loquat",
+      "Japanese medlar",
+      "Nispero"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 28,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "The seeds contain cyanogenic compounds, as in other rose-family fruits — eat the flesh and set the pits aside.",
+    "careNotes": "An easygoing evergreen that flowers in autumn and ripens its fruit in early spring. Water deeply on a dry-down, keeping it steadier while the fruit is swelling.",
+    "inatTaxonId": 76949,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "macadamia-integrifolia",
+    "latinName": "Macadamia integrifolia",
+    "commonNames": [
+      "Macadamia",
+      "Macadamia nut",
+      "Queensland nut"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 30,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "The raw nuts and their husks are toxic to dogs — gather windfalls before curious pets reach them.",
+    "careNotes": "A handsome evergreen with a shallow root system, so keep it steadily but never soggily watered. Shelter it from hard frost and strong wind, especially while young.",
+    "inatTaxonId": 287245,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "malus-domestica-anna",
+    "latinName": "Malus domestica 'Anna'",
+    "commonNames": [
+      "Apple",
+      "Anna apple",
+      "Low-chill apple"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 30,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "Apple pips contain cyanogenic compounds — enjoy the fruit and don't chew the seeds.",
+    "careNotes": "Low-chill cultivars such as 'Anna' fruit dependably where winters are warm. Water deeply and regularly through the growing season, easing off once the tree is dormant.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "mangifera-indica",
+    "latinName": "Mangifera indica",
+    "commonNames": [
+      "Mango"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 30,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "The sap and skin contain urushiol-like compounds (mango is a poison-ivy relative) that can irritate sensitive skin — handle prunings and peel with care.",
+    "careNotes": "Needs real warmth and a frost-free spot to thrive. Water regularly through flowering and fruiting, then let it dry out a little in between to encourage the next bloom.",
+    "inatTaxonId": 48872,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "passiflora-edulis",
+    "latinName": "Passiflora edulis",
+    "commonNames": [
+      "Passion fruit",
+      "Passionfruit",
+      "Maracuyá"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 30,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "The unripe rind and leaves contain cyanogenic compounds — let the fruit ripen fully before eating.",
+    "careNotes": "A fast, hungry climber that fruits on its new growth, so give it a sturdy support. Water deeply through the warm months and feed regularly to keep it cropping.",
+    "inatTaxonId": 51446,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "prunus-armeniaca",
+    "latinName": "Prunus armeniaca",
+    "commonNames": [
+      "Apricot"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 28,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "The pits and wilted leaves contain cyanogenic compounds — eat the flesh and discard the stones.",
+    "careNotes": "Low-chill varieties crop well where winters stay mild. Water deeply while the fruit sizes up, then let it dry down between soaks, and give it sharp drainage.",
+    "inatTaxonId": 135331,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "prunus-persica",
+    "latinName": "Prunus persica",
+    "commonNames": [
+      "Peach",
+      "Nectarine"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 30,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "The stones, bark, and wilted leaves contain cyanogenic compounds — enjoy the fruit and keep prunings away from grazing pets.",
+    "careNotes": "Low-chill peaches and nectarines fruit reliably in warm-winter gardens. Water deeply and regularly while the fruit swells, easing back once it has been picked.",
+    "inatTaxonId": 78755,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "prunus-salicina",
+    "latinName": "Prunus salicina",
+    "commonNames": [
+      "Plum",
+      "Japanese plum",
+      "Santa Rosa plum"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 28,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "Like other stone fruits, the pits and wilted foliage contain cyanogenic compounds — eat the flesh and set the stones aside.",
+    "careNotes": "Japanese plums suit mild winters and ripen in early summer. Water deeply as the fruit fills out, then allow a good dry-down between soaks.",
+    "inatTaxonId": 464594,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "psidium-guajava",
+    "latinName": "Psidium guajava",
+    "commonNames": [
+      "Guava",
+      "Common guava",
+      "Apple guava"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 30,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Fast-growing and forgiving, fruiting best with regular water through the warm months and taking a hard prune in its stride. Ease off watering as the weather cools.",
+    "inatTaxonId": 62859,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "ziziphus-jujuba",
+    "latinName": "Ziziphus jujuba",
+    "commonNames": [
+      "Jujube",
+      "Chinese date",
+      "Red date"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 25,
+    "bandHighPct": 33,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Exceptionally heat-loving and drought-tolerant, fruiting well in the hottest, driest corner you have. Water deeply but infrequently once established, with a good dry-down between soaks.",
+    "inatTaxonId": 428365,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  }
+]

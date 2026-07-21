@@ -1,0 +1,27 @@
+[
+  {
+    "id": "cyclamen-persicum",
+    "latinName": "Cyclamen persicum",
+    "commonNames": [
+      "Cyclamen",
+      "Florist's cyclamen",
+      "Persian violet"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "The tuber holds the most saponins — keep it and any dropped leaves away from pets that might dig or chew.",
+    "careNotes": "Water from below when the surface feels dry, keeping the crown and the top of the tuber dry, and give it cool, bright conditions for the longest run of flowers. When it yellows and slows in warm weather it is heading into its natural rest, so ease right off on water.",
+    "inatTaxonId": 341141,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  }
+]

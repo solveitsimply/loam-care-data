@@ -1,0 +1,29 @@
+{
+  "datasetName": "Loam care data",
+  "datasetLicense": "ODbL-1.0",
+  "datasetURL": "https://github.com/solveitsimply/loam-care-data",
+  "generated": "2026-07-20",
+  "note": "Loam's care database is original curation, published openly under ODbL 1.0. Trefle and USDA PLANTS are credited for taxonomy and common-name cross-checks; neither supplies watering guidance.",
+  "odblSummary": "In plain English: you're free to share and adapt this data, as long as you credit Loam, keep any redistributed database open under the same licence, and note what you changed.",
+  "odblURL": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "entries": [
+    {
+      "source": "Loam original curation",
+      "license": "ODbL-1.0",
+      "url": "https://github.com/solveitsimply/loam-care-data",
+      "detail": "Every moisture band, light and humidity preference, toxicity note, and care note."
+    },
+    {
+      "source": "Trefle",
+      "license": "ODbL-1.0",
+      "url": "https://trefle.io",
+      "detail": "Taxonomy and common-name cross-checks. Never a source of watering guidance."
+    },
+    {
+      "source": "USDA PLANTS Database",
+      "license": "Public domain (U.S. Government work)",
+      "url": "https://plants.usda.gov",
+      "detail": "Taxonomy and native-range cross-checks."
+    }
+  ]
+}

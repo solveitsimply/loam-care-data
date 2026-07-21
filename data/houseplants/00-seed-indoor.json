@@ -1,0 +1,649 @@
+[
+  {
+    "id": "monstera-deliciosa",
+    "latinName": "Monstera deliciosa",
+    "commonNames": [
+      "Monstera",
+      "Swiss cheese plant",
+      "Monstera deliciosa"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — best kept out of reach of curious cats, dogs, and small children.",
+    "careNotes": "Let the top inch or two of mix dry before watering, and give it a moss pole to climb if you want the big fenestrated leaves. It forgives a missed watering far more readily than it forgives soggy roots.",
+    "inatTaxonId": 122521,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "epipremnum-aureum",
+    "latinName": "Epipremnum aureum",
+    "commonNames": [
+      "Golden pothos",
+      "Pothos",
+      "Devil's ivy"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — best kept out of reach of nibbling cats, dogs, and children.",
+    "careNotes": "One of the most forgiving vines there is: water when the top third of the mix dries and trim long runners to keep it full. Pale, washed-out leaves usually mean it would like a little more light.",
+    "inatTaxonId": 69223,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "philodendron-hederaceum",
+    "latinName": "Philodendron hederaceum",
+    "commonNames": [
+      "Heartleaf philodendron",
+      "Philodendron",
+      "Sweetheart plant"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — keep it away from pets and small children who might chew it.",
+    "careNotes": "Water when the top of the mix dries and let it trail or climb, whichever suits the spot. Leggy stems with wide gaps between the leaves are its way of asking for brighter light.",
+    "inatTaxonId": 120490,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "dracaena-trifasciata",
+    "latinName": "Dracaena trifasciata",
+    "commonNames": [
+      "Snake plant",
+      "Mother-in-law's tongue",
+      "Sansevieria"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "low",
+    "humidity": "low",
+    "toxicityNote": "Contains saponins — best kept away from cats and dogs that like to nibble.",
+    "careNotes": "About as drought-proof as houseplants get: let the mix dry almost completely, then water sparingly. Soft, mushy leaves nearly always mean too much water, so lean toward neglect, especially in winter.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "zamioculcas-zamiifolia",
+    "latinName": "Zamioculcas zamiifolia",
+    "commonNames": [
+      "ZZ plant",
+      "Zanzibar gem",
+      "Zamioculcas"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "low",
+    "humidity": "low",
+    "toxicityNote": "Contains calcium oxalates — the sap can irritate skin, so keep it from pets and children.",
+    "careNotes": "Its potato-like rhizomes store water, so wait until the mix is thoroughly dry before watering again. It tolerates a dim corner and an irregular schedule better than almost anything else.",
+    "inatTaxonId": 367277,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "ficus-lyrata",
+    "latinName": "Ficus lyrata",
+    "commonNames": [
+      "Fiddle-leaf fig",
+      "Fiddle leaf fig"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "The milky sap can irritate skin and is listed as toxic to cats and dogs.",
+    "careNotes": "Give it a bright, stable spot and water when the top inch dries; it dislikes both drought and soggy roots and sulks when moved. Brown spots usually trace back to inconsistent watering rather than too little.",
+    "inatTaxonId": 201458,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "ficus-elastica",
+    "latinName": "Ficus elastica",
+    "commonNames": [
+      "Rubber plant",
+      "Rubber tree",
+      "Rubber fig"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "The milky sap can irritate skin and is listed as toxic to cats and dogs.",
+    "careNotes": "Water when the top inch of mix dries and wipe the broad leaves so they stay glossy and gather light. It leans toward bright, indirect light and grows leggy in a dim room.",
+    "inatTaxonId": 126507,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "chlorophytum-comosum",
+    "latinName": "Chlorophytum comosum",
+    "commonNames": [
+      "Spider plant",
+      "Airplane plant",
+      "Ribbon plant"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Generally listed as non-toxic to cats and dogs.",
+    "careNotes": "An easygoing plant that likes steady, light moisture but shrugs off the occasional lapse. Crispy leaf tips usually point to very dry air or minerals in tap water rather than a watering mistake.",
+    "inatTaxonId": 322492,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "hoya-carnosa",
+    "latinName": "Hoya carnosa",
+    "commonNames": [
+      "Hoya",
+      "Wax plant",
+      "Porcelain flower"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Generally listed as non-toxic to cats and dogs.",
+    "careNotes": "Its semi-succulent leaves let it dry out between waterings, so water only when the top of the mix is dry. Leave the spent flower spurs on — next year's blooms form from the very same stubs.",
+    "inatTaxonId": 129523,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "anthurium-andraeanum",
+    "latinName": "Anthurium andraeanum",
+    "commonNames": [
+      "Anthurium",
+      "Flamingo flower",
+      "Laceleaf"
+    ],
+    "category": "tropical",
+    "bandLowPct": 35,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": "Contains calcium oxalates — keep it out of reach of pets and small children.",
+    "careNotes": "Keep the mix lightly and evenly moist and give it warmth and humidity for a steady run of the waxy spathes. Let the surface dry just slightly between waterings so the roots never sit wet.",
+    "inatTaxonId": 69235,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "alocasia-amazonica",
+    "latinName": "Alocasia × amazonica",
+    "commonNames": [
+      "Alocasia",
+      "African mask plant",
+      "Elephant ear"
+    ],
+    "category": "tropical",
+    "bandLowPct": 35,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": "Contains calcium oxalates — the sap is a strong irritant, so keep it well away from pets and children.",
+    "careNotes": "A thirsty grower in warmth and bright light, happiest with evenly moist (never soggy) mix and humid air. It often rests in winter, so ease off the water then and don't panic if it drops a leaf or two.",
+    "inatTaxonId": null,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "aglaonema-commutatum",
+    "latinName": "Aglaonema commutatum",
+    "commonNames": [
+      "Chinese evergreen",
+      "Aglaonema"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — best kept away from cats, dogs, and small children.",
+    "careNotes": "Tolerant of lower light and a relaxed schedule: water when the top third of the mix dries. The plainer green kinds cope with dimmer rooms than the pink and red ones, which want more light to hold their colour.",
+    "inatTaxonId": 158118,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "dieffenbachia-seguine",
+    "latinName": "Dieffenbachia seguine",
+    "commonNames": [
+      "Dumb cane",
+      "Dieffenbachia",
+      "Leopard lily"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — the sap is a strong mouth irritant, so keep it away from pets and small children.",
+    "careNotes": "Water when the top inch dries and keep it out of cold draughts, which it dislikes. Turn the pot a quarter each week so it grows evenly rather than leaning toward the window.",
+    "inatTaxonId": 206266,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "chamaedorea-elegans",
+    "latinName": "Chamaedorea elegans",
+    "commonNames": [
+      "Parlour palm",
+      "Parlor palm",
+      "Neanthe bella palm"
+    ],
+    "category": "tropical",
+    "bandLowPct": 33,
+    "bandHighPct": 40,
+    "light": "low",
+    "humidity": "average",
+    "toxicityNote": "Generally listed as non-toxic to cats and dogs.",
+    "careNotes": "A classic low-light palm: keep the mix lightly moist and avoid letting it dry out fully or sit waterlogged. Brown tips are usually dry air, which a group of plants or a gentle misting helps.",
+    "inatTaxonId": 283400,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "pachira-aquatica",
+    "latinName": "Pachira aquatica",
+    "commonNames": [
+      "Money tree",
+      "Money plant",
+      "Guiana chestnut"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Generally listed as non-toxic to cats and dogs.",
+    "careNotes": "Despite the name it dislikes constantly wet feet: water when the top inch or two dries, then let it drain freely. Yellowing leaves are more often too much water than too little.",
+    "inatTaxonId": 154852,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "peperomia-obtusifolia",
+    "latinName": "Peperomia obtusifolia",
+    "commonNames": [
+      "Peperomia",
+      "Baby rubber plant",
+      "Radiator plant"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "Generally listed as non-toxic to cats and dogs.",
+    "careNotes": "The thick, semi-succulent leaves hold water, so let the mix dry out well between drinks. Limp or translucent leaves are a sign it has been watered too often.",
+    "inatTaxonId": 166493,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "syngonium-podophyllum",
+    "latinName": "Syngonium podophyllum",
+    "commonNames": [
+      "Arrowhead plant",
+      "Syngonium",
+      "Goosefoot plant"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalates — keep it out of reach of pets and small children.",
+    "careNotes": "Water when the top of the mix dries and pinch back the trailing stems to keep it bushy rather than straggly. The leaves change from arrow-shaped to lobed as it matures, which is just its habit.",
+    "inatTaxonId": 143208,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "spathiphyllum-wallisii",
+    "latinName": "Spathiphyllum wallisii",
+    "commonNames": [
+      "Peace lily",
+      "Spathiphyllum"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "low",
+    "humidity": "high",
+    "toxicityNote": "Contains calcium oxalates — keep it away from pets and small children who might chew the leaves.",
+    "careNotes": "One of the few plants that tells you plainly when it is thirsty, with a droop that lifts within hours of watering. Keep the mix consistently moist and give it a shadier spot than most, since direct sun scorches the leaves.",
+    "inatTaxonId": 284040,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "calathea",
+    "latinName": "Goeppertia makoyana",
+    "commonNames": [
+      "Calathea",
+      "Peacock plant",
+      "Goeppertia"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": "Generally listed as non-toxic to cats and dogs.",
+    "careNotes": "Keep the mix evenly moist and the air humid, and use filtered or rested tap water, as the leaves are sensitive to fluoride and hard water. Crisp edges usually mean the air is too dry rather than the soil.",
+    "inatTaxonId": 1172810,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "nephrolepis-exaltata",
+    "latinName": "Nephrolepis exaltata",
+    "commonNames": [
+      "Boston fern",
+      "Sword fern",
+      "Nephrolepis"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": "Generally listed as non-toxic to cats and dogs.",
+    "careNotes": "A thirsty fern that never wants to dry out fully: keep the mix damp and the air humid, especially indoors. Steady leaf drop is almost always a sign the air or soil has gone too dry.",
+    "inatTaxonId": 130866,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "fittonia-albivenis",
+    "latinName": "Fittonia albivenis",
+    "commonNames": [
+      "Nerve plant",
+      "Fittonia",
+      "Mosaic plant"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "Dramatic but honest: it faints flat when thirsty and springs back within the hour once watered. Keep the mix lightly moist and the humidity up and it will stay far calmer.",
+    "inatTaxonId": 327855,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "aloe-vera",
+    "latinName": "Aloe vera",
+    "commonNames": [
+      "Aloe vera",
+      "Aloe",
+      "Medicine plant"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": "The leaf latex is listed as toxic to cats and dogs if eaten.",
+    "careNotes": "A true succulent: soak it, then let the mix dry out completely before the next watering, and keep it in strong light. Thin, curling leaves mean it wants more water; mushy, translucent ones mean far too much.",
+    "inatTaxonId": 126882,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "echeveria-elegans",
+    "latinName": "Echeveria elegans",
+    "commonNames": [
+      "Echeveria",
+      "Mexican snowball",
+      "Hen and chicks"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Water only when the mix is fully dry, pouring at the base to keep the rosette dry, and give it the brightest light you can. Stretching and pale colour mean it is reaching for more sun.",
+    "inatTaxonId": 206749,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "crassula-ovata",
+    "latinName": "Crassula ovata",
+    "commonNames": [
+      "Jade plant",
+      "Jade",
+      "Crassula"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": "Listed as mildly toxic to cats and dogs if the leaves are chewed.",
+    "careNotes": "Let the mix dry out completely between waterings; the plump leaves are a water store, and overwatering is the usual undoing. Wrinkled leaves mean it is thirsty, while soft, dropping ones mean it has had too much.",
+    "inatTaxonId": 76465,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "haworthia",
+    "latinName": "Haworthiopsis attenuata",
+    "commonNames": [
+      "Haworthia",
+      "Zebra plant",
+      "Zebra haworthia"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": "Generally listed as non-toxic to cats and dogs.",
+    "careNotes": "A small, slow succulent that takes less light than most and wants the mix fully dry between waterings. Water at the base rather than into the rosette to keep the centre from rotting.",
+    "inatTaxonId": 577654,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "curio-rowleyanus",
+    "latinName": "Curio rowleyanus",
+    "commonNames": [
+      "String of pearls",
+      "String-of-pearls",
+      "Senecio rowleyanus"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": "The bead-like leaves are listed as toxic to cats and dogs, and the sap can irritate skin.",
+    "careNotes": "Let the mix dry out between waterings; the little beads store water and shrivel slightly when it is genuinely time to drink. Shallow and delicate, it prefers a snug pot and bright light.",
+    "inatTaxonId": 943005,
+    "plantingContext": "indoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  }
+]

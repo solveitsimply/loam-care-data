@@ -1,0 +1,531 @@
+[
+  {
+    "id": "aeonium-arboreum",
+    "latinName": "Aeonium arboreum",
+    "commonNames": [
+      "Tree aeonium",
+      "Tree houseleek",
+      "Irish rose"
+    ],
+    "category": "succulent",
+    "bandLowPct": 17,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A winter-grower that takes its rest in high summer, when the rosettes tighten up — that is normal, not distress. Give it bright light with some afternoon shade inland, water when the top of the soil dries, and ease off during its summer lull.",
+    "inatTaxonId": 67717,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "aeonium-arboreum-zwartkop",
+    "latinName": "Aeonium arboreum 'Zwartkop'",
+    "commonNames": [
+      "Black rose aeonium",
+      "Black tree aeonium",
+      "Zwartkop"
+    ],
+    "category": "succulent",
+    "bandLowPct": 17,
+    "bandHighPct": 20,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "The near-black rosettes darken most in strong light, so give it the brightest spot that will not scorch. Like other aeoniums it grows in the cool season and rests in summer heat, so water when the surface dries and back off while it is dormant.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "agave-attenuata",
+    "latinName": "Agave attenuata",
+    "commonNames": [
+      "Foxtail agave",
+      "Lion's tail agave",
+      "Swan's neck agave",
+      "Soft-leaf agave"
+    ],
+    "category": "succulent",
+    "bandLowPct": 16,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": "The sap can irritate skin, so rinse your hands after cutting a leaf.",
+    "careNotes": "A soft, spineless agave that asks for very little — deep, occasional soaks through the warm months and next to nothing in winter, all on sharp-draining ground. It takes coastal sun happily but likes a little afternoon shade inland, where hard glare can bleach the leaves.",
+    "inatTaxonId": 209357,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "agave-blue-glow",
+    "latinName": "Agave 'Blue Glow'",
+    "commonNames": [
+      "Blue Glow agave",
+      "Blue glow"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 19,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "A fine spine tips each leaf and the sap can irritate skin, so site it back from paths and handle with gloves.",
+    "careNotes": "A slow, tidy hybrid that wants sharp drainage and only infrequent deep watering once established. Its powder-blue leaves colour best in full sun, though the hottest inland spots are kinder to it with a little afternoon shade.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "agave-parryi",
+    "latinName": "Agave parryi",
+    "commonNames": [
+      "Parry's agave",
+      "Mescal agave",
+      "Artichoke agave"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 19,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "The sap can irritate skin and the leaf tips are sharp, so site it back from paths and wear gloves to trim it.",
+    "careNotes": "Thrives on neglect in gritty, fast-draining soil: soak deeply when the ground is dry, then leave it be, tapering off almost entirely over winter. Give it open space and full sun and it holds its tight, artichoke rosette for years.",
+    "inatTaxonId": 119302,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "agave-victoriae-reginae",
+    "latinName": "Agave victoriae-reginae",
+    "commonNames": [
+      "Queen Victoria agave",
+      "Royal agave",
+      "Queen of the agaves"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 18,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "Each leaf ends in a hard spine and the sap can irritate skin, so site it away from paths and wear gloves to trim it.",
+    "careNotes": "One of the slowest and most sculptural agaves, happiest in gritty soil that never stays wet. Water sparingly and only when the ground is dry — its compact, white-pencilled dome is undone far more often by damp than by drought.",
+    "inatTaxonId": 204924,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "aloe-arborescens",
+    "latinName": "Aloe arborescens",
+    "commonNames": [
+      "Torch aloe",
+      "Krantz aloe",
+      "Candelabra aloe",
+      "Octopus aloe"
+    ],
+    "category": "succulent",
+    "bandLowPct": 16,
+    "bandHighPct": 20,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "The leaf sap can cause stomach upset if eaten, so it is easy to site away from nibbling pets and children.",
+    "careNotes": "An easy, fast-growing aloe that lights up with orange flower spikes in winter; give it full sun, lean soil and only occasional deep watering. It shrugs off drought, so let the ground dry well between drinks and ease right off in the cool months.",
+    "inatTaxonId": 81518,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "aloe-blue-elf",
+    "latinName": "Aloe 'Blue Elf'",
+    "commonNames": [
+      "Blue Elf aloe",
+      "Blue elf",
+      "Aloe hybrid"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 18,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "Like other aloes, the leaf gel and latex can upset cats and dogs if eaten — best kept out of reach.",
+    "careNotes": "A tough, water-wise aloe for a sunny border: deep, infrequent soaks in the growing season and almost nothing in winter. Its blue-grey leaves take full sun happily, and the coral flower spikes draw hummingbirds.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "aloe-ferox",
+    "latinName": "Aloe ferox",
+    "commonNames": [
+      "Cape aloe",
+      "Bitter aloe",
+      "Red aloe"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 19,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "The bitter leaf sap can cause stomach upset if eaten, and the leaves carry spines, so site it away from paths and browsing pets.",
+    "careNotes": "A bold, single-stemmed aloe for full sun and sharp drainage, drought-tough once its roots take hold. Water deeply but rarely in the warm season and barely at all in winter — standing moisture is the main thing it resents.",
+    "inatTaxonId": 124412,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "aloe-striata",
+    "latinName": "Aloe striata",
+    "commonNames": [
+      "Coral aloe"
+    ],
+    "category": "succulent",
+    "bandLowPct": 16,
+    "bandHighPct": 20,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": "The leaf sap can cause stomach upset if eaten, so it is easy to keep out of reach of nibbling pets and children.",
+    "careNotes": "A smooth, spineless aloe with coral-edged leaves that takes full sun on the coast and welcomes light afternoon shade inland. Let the soil dry between deep, infrequent soaks and keep it on the dry side through winter.",
+    "inatTaxonId": 202558,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "cereus-repandus",
+    "latinName": "Cereus repandus",
+    "commonNames": [
+      "Peruvian apple cactus",
+      "Column cactus",
+      "Hedge cactus",
+      "Cereus"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 18,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "The ribs carry sharp spines, so site it back from paths and handle with care when pruning.",
+    "careNotes": "A fast, columnar cactus for a sunny spot: deep, occasional soaks in the warm months and almost nothing in winter. Give it room and sharp drainage, and it will climb steadily upward.",
+    "inatTaxonId": 320319,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "cotyledon-orbiculata",
+    "latinName": "Cotyledon orbiculata",
+    "commonNames": [
+      "Pig's ear",
+      "Pig's ears",
+      "Round-leaf navel-wort"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 19,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "All parts can be toxic if eaten, so it is best sited away from where children and grazing pets browse.",
+    "careNotes": "A rounded, powder-coated shrublet for full sun and gritty soil, carrying coral bells on tall stems. Let the soil dry well between deep waterings and keep it dry through winter, when too much moisture is its main undoing.",
+    "inatTaxonId": 76462,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "curio-mandraliscae",
+    "latinName": "Curio mandraliscae",
+    "commonNames": [
+      "Blue chalksticks",
+      "Blue chalk fingers",
+      "Blue chalk sticks"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 19,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "Best kept from pets and children who might chew the stems, and the sap can irritate skin.",
+    "careNotes": "A low, spreading mat of chalky blue fingers that asks only for sun and sharp drainage. Let the soil dry between soaks — it is a tidy, drought-tough groundcover that resents staying wet far more than staying dry.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "cylindropuntia-bigelovii",
+    "latinName": "Cylindropuntia bigelovii",
+    "commonNames": [
+      "Teddy bear cholla",
+      "Teddy-bear cholla",
+      "Jumping cholla"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 18,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "Its barbed segments detach and cling at the lightest touch, so site it well away from paths and pets and handle it only with thick gloves.",
+    "careNotes": "A desert cactus built for heat and drought — full sun, gritty soil and only rare watering once established. Handsome from a little distance, it is best given plenty of room and left largely to itself.",
+    "inatTaxonId": 49351,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "delosperma-cooperi",
+    "latinName": "Delosperma cooperi",
+    "commonNames": [
+      "Trailing ice plant",
+      "Purple ice plant",
+      "Hardy ice plant",
+      "Pink carpet"
+    ],
+    "category": "succulent",
+    "bandLowPct": 16,
+    "bandHighPct": 20,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A low, spreading groundcover that carpets itself in bright, daisy-like flowers under full sun. Let the soil dry between waterings — it roots quickly and is drought-tough, and it dislikes staying soggy.",
+    "inatTaxonId": 144018,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "dudleya-brittonii",
+    "latinName": "Dudleya brittonii",
+    "commonNames": [
+      "Britton's dudleya",
+      "Giant chalk dudleya",
+      "Chalk liveforever"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 18,
+    "light": "bright",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A California native that rests through the dry summer and grows in the cool, wet season, so water lightly in winter and leave it nearly dry in summer. Pour at the soil line to keep water off the chalky rosette, and give it bright light with a little afternoon shade.",
+    "inatTaxonId": 1472231,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "echinocactus-grusonii",
+    "latinName": "Echinocactus grusonii",
+    "commonNames": [
+      "Golden barrel cactus",
+      "Golden barrel",
+      "Mother-in-law's cushion"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 18,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "Densely armed with stiff spines, so site it back from paths and handle it with folded card or thick gloves.",
+    "careNotes": "A slow, globe-shaped cactus that stores its own water — soak it when the soil is fully dry through the warm season, then keep it nearly dry in winter. Full sun and gritty, fast-draining ground keep it plump and evenly ribbed.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "furcraea-foetida-mediopicta",
+    "latinName": "Furcraea foetida 'Mediopicta'",
+    "commonNames": [
+      "Variegated false agave",
+      "Mauritius hemp",
+      "Giant false agave"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 19,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "The sap can irritate skin, so wear gloves when you tidy or divide it.",
+    "careNotes": "An agave look-alike with softer, spineless leaves that wants full sun and free-draining ground. Water deeply but seldom in the warm months and sparingly in winter; it is drought-tough once settled in.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "opuntia-ficus-indica",
+    "latinName": "Opuntia ficus-indica",
+    "commonNames": [
+      "Prickly pear",
+      "Indian fig",
+      "Mission cactus",
+      "Barbary fig"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 18,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "As well as spines it carries tufts of tiny barbed glochids that lodge in skin, so handle with thick gloves and site it away from paths.",
+    "careNotes": "About as tough as a cactus gets: full sun, lean soil and only the occasional deep soak once established. Water a little more freely while the pads and fruit are forming, then let it coast — it stores plenty on its own.",
+    "inatTaxonId": 64119,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "portulaca-grandiflora",
+    "latinName": "Portulaca grandiflora",
+    "commonNames": [
+      "Moss rose",
+      "Sun rose",
+      "Rose moss",
+      "Eleven o'clock"
+    ],
+    "category": "succulent",
+    "bandLowPct": 17,
+    "bandHighPct": 20,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "Contains oxalates that can cause stomach upset if grazed in quantity, so it is worth keeping nibbling pets from feasting on it.",
+    "careNotes": "A cheerful warm-season annual whose flowers open with the sun, thriving on heat, poor soil and dry spells. Water lightly when the top of the soil dries — it handles a missed watering far better than wet feet.",
+    "inatTaxonId": 167309,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "yucca-gloriosa",
+    "latinName": "Yucca gloriosa",
+    "commonNames": [
+      "Spanish dagger",
+      "Moundlily yucca",
+      "Palm lily",
+      "Sea islands yucca"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 18,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "The rigid leaf tips are needle-sharp and the sap can irritate skin, so site it well back from paths and wear gloves to trim it.",
+    "careNotes": "An architectural, sword-leaved yucca for full sun and free-draining ground, unfazed by heat and drought. Water deeply but rarely once established, and give it room to spread since the leaf tips are stiff and sharp.",
+    "inatTaxonId": 170388,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  }
+]

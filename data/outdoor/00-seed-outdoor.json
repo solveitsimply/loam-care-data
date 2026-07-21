@@ -1,0 +1,713 @@
+[
+  {
+    "id": "strelitzia-reginae",
+    "latinName": "Strelitzia reginae",
+    "commonNames": [
+      "Bird of paradise",
+      "Crane flower",
+      "Strelitzia"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "The seeds and pods are listed as toxic to cats and dogs.",
+    "careNotes": "Give it the brightest spot you have and water when the top inch dries; the more light it gets, the likelier it is to flower. Split leaves are normal and help it shed wind — nothing to worry about.",
+    "inatTaxonId": 49143,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "agave-americana",
+    "latinName": "Agave americana",
+    "commonNames": [
+      "Agave",
+      "Century plant",
+      "Maguey"
+    ],
+    "category": "succulent",
+    "bandLowPct": 15,
+    "bandHighPct": 20,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "The sap can irritate skin and eyes, so wear gloves to trim it and keep the spined tips away from pets and paths.",
+    "careNotes": "Thrives on neglect and full sun, with deep, infrequent soaks in the growing season and next to nothing in winter. Give it room, and site it back from walkways since the leaf tips are sharp.",
+    "inatTaxonId": 64103,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "meyer-lemon",
+    "latinName": "Citrus × meyeri",
+    "commonNames": [
+      "Meyer lemon",
+      "Lemon",
+      "Meyer"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 28,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Water deeply when the top inch or two of mix dries, then let it drain fully; citrus hates standing water but resents drought too. Feed through the warm months with a citrus fertiliser to keep the leaves deep green.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "sweet-orange",
+    "latinName": "Citrus × sinensis",
+    "commonNames": [
+      "Orange",
+      "Sweet orange"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 28,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Give it full sun and deep, thorough waterings once the top couple of inches dry, easing off in winter. Steady moisture while the fruit is swelling helps keep it from splitting later.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "avocado",
+    "latinName": "Persea americana",
+    "commonNames": [
+      "Avocado",
+      "Alligator pear"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 30,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "Leaves, bark, and unripe fruit contain persin — keep pets, especially birds and rabbits, away from them.",
+    "careNotes": "In a container it wants deep watering once the surface dries, with a fast-draining mix so the roots never stay wet. It is tender to cold and wind, so give it shelter and the sunniest spot you have.",
+    "inatTaxonId": 62831,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "common-fig",
+    "latinName": "Ficus carica",
+    "commonNames": [
+      "Fig",
+      "Common fig",
+      "Edible fig"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 25,
+    "bandHighPct": 33,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "The milky sap can irritate skin and is listed as toxic to cats and dogs.",
+    "careNotes": "Deep, infrequent watering suits an established fig: let it dry down between soaks, watering more freely only while the fruit is swelling. In a pot it fruits happily and stays a manageable size.",
+    "inatTaxonId": 60218,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "olive",
+    "latinName": "Olea europaea",
+    "commonNames": [
+      "Olive",
+      "Olive tree"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 25,
+    "bandHighPct": 32,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Slow, tough, and drought-tolerant: water deeply but wait until the mix is well dried, and never let it sit wet. Sharp drainage matters far more to an olive than frequent watering.",
+    "inatTaxonId": 57140,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "pomegranate",
+    "latinName": "Punica granatum",
+    "commonNames": [
+      "Pomegranate"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 25,
+    "bandHighPct": 33,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Drought-tolerant once established, it likes a deep soak followed by a good dry-down. Consistent watering as the fruit develops helps keep it from splitting at harvest.",
+    "inatTaxonId": 58300,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "rose",
+    "latinName": "Rosa ×hybrida",
+    "commonNames": [
+      "Rose",
+      "Garden rose"
+    ],
+    "category": "citrusFruit",
+    "bandLowPct": 30,
+    "bandHighPct": 35,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "The thorns are sharp — prune with gloves and set it back from walkways where people pass.",
+    "careNotes": "Water deeply at the base a couple of times a week rather than little and often, keeping the leaves dry to discourage mildew. A mulch holds the moisture in and saves a lot of watering through summer.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "bougainvillea",
+    "latinName": "Bougainvillea glabra",
+    "commonNames": [
+      "Bougainvillea",
+      "Paper flower"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": "The thorns are sharp and the sap can cause a skin rash — wear gloves and long sleeves when pruning.",
+    "careNotes": "Bright, hot, and on the dry side is what it wants: let it dry well between waterings, since a little stress actually brings on more of the papery bracts. Too much water gives lush leaves and few flowers.",
+    "inatTaxonId": 159346,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "tropical-hibiscus",
+    "latinName": "Hibiscus rosa-sinensis",
+    "commonNames": [
+      "Tropical hibiscus",
+      "Hibiscus",
+      "Chinese hibiscus"
+    ],
+    "category": "tropical",
+    "bandLowPct": 33,
+    "bandHighPct": 40,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A thirsty, sun-loving bloomer: keep the mix evenly moist through the warm months and feed regularly for a steady show of flowers. Buds dropping unopened usually follow a swing between too wet and too dry.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "plumeria",
+    "latinName": "Plumeria rubra",
+    "commonNames": [
+      "Plumeria",
+      "Frangipani"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "The milky sap can irritate skin and eyes — wash it off after pruning.",
+    "careNotes": "Water freely in the heat of summer, then taper right off as it slows or drops its leaves for winter; the fat stems store water and rot if kept wet while dormant. Full sun and sharp drainage bring the best scent and bloom.",
+    "inatTaxonId": 123438,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "english-lavender",
+    "latinName": "Lavandula angustifolia",
+    "commonNames": [
+      "Lavender",
+      "English lavender"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Lean soil, full sun, and sharp drainage keep lavender happy: water a new plant to settle it in, then let it largely fend for itself. Wet feet and rich soil are what usually kill it, not drought.",
+    "inatTaxonId": 133395,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "rosemary",
+    "latinName": "Salvia rosmarinus",
+    "commonNames": [
+      "Rosemary"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A tough Mediterranean shrub that wants full sun and only occasional deep watering once established. Let the soil dry well between drinks; in a pot, sharp drainage matters more than anything.",
+    "inatTaxonId": 636795,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "thyme",
+    "latinName": "Thymus vulgaris",
+    "commonNames": [
+      "Thyme",
+      "Common thyme",
+      "Garden thyme"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Happiest in poor, gritty, well-drained soil and full sun, with water only when the soil has dried. Overwatering and heavy, rich soil are the quickest ways to lose it.",
+    "inatTaxonId": 85469,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "culinary-sage",
+    "latinName": "Salvia officinalis",
+    "commonNames": [
+      "Sage",
+      "Common sage",
+      "Garden sage"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A drought-tolerant Mediterranean herb that likes full sun and a good dry-down between waterings. Give it airflow and a light prune to keep the growth from going woody and sparse.",
+    "inatTaxonId": 51738,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "autumn-sage",
+    "latinName": "Salvia greggii",
+    "commonNames": [
+      "Autumn sage",
+      "Gregg's sage",
+      "Salvia greggii"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 15,
+    "bandHighPct": 22,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "Tough and heat-loving, it flowers for months on very little water once its roots are down. A light shear after each flush of bloom keeps it neat and coaxes out the next.",
+    "inatTaxonId": 168380,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "garden-geranium",
+    "latinName": "Pelargonium × hortorum",
+    "commonNames": [
+      "Geranium",
+      "Garden geranium",
+      "Pelargonium",
+      "Zonal geranium"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "Garden geraniums (Pelargonium) are listed as toxic to cats and dogs.",
+    "careNotes": "Let the soil dry between waterings; these so-called geraniums are more drought-tolerant than they look and rot in constantly damp soil. Deadhead the spent flower heads to keep new ones coming all season.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "star-jasmine",
+    "latinName": "Trachelospermum jasminoides",
+    "commonNames": [
+      "Star jasmine",
+      "Confederate jasmine",
+      "Trachelospermum",
+      "Jazmín"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 20,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Once established it is fairly drought-tolerant, wanting a deep soak when the top of the soil dries rather than frequent sips. Give it sun for the heaviest, sweetest flush of scented flowers.",
+    "inatTaxonId": 169856,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "oregano",
+    "latinName": "Origanum vulgare",
+    "commonNames": [
+      "Oregano",
+      "Wild marjoram"
+    ],
+    "category": "mediterranean",
+    "bandLowPct": 18,
+    "bandHighPct": 25,
+    "light": "fullSun",
+    "humidity": "low",
+    "toxicityNote": null,
+    "careNotes": "A Mediterranean herb that likes full sun and dry-ish soil: water only when the soil has dried, and hold back a little to keep the flavour concentrated. Trim it regularly and it stays compact and productive.",
+    "inatTaxonId": 61396,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "basil",
+    "latinName": "Ocimum basilicum",
+    "commonNames": [
+      "Basil",
+      "Sweet basil"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 40,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A thirsty, tender annual: keep the soil evenly moist and never let it wilt, which sets it back quickly. Pinch out the growing tips often to keep it bushy and delay it running to flower.",
+    "inatTaxonId": 61398,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "tomato",
+    "latinName": "Solanum lycopersicum",
+    "commonNames": [
+      "Tomato"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 38,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "The leaves and stems contain solanine and are toxic to pets, though the ripe fruit is fine for people.",
+    "careNotes": "Wants deep, even watering; irregular soil moisture is the usual cause of split fruit and blossom-end rot. A mulch steadies the moisture and cuts down how often you need to water in high summer.",
+    "inatTaxonId": 51737,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "bell-pepper",
+    "latinName": "Capsicum annuum",
+    "commonNames": [
+      "Bell pepper",
+      "Sweet pepper",
+      "Capsicum"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 38,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Give it warmth, full sun, and steady, even moisture while the fruit is setting and swelling. Let the top of the soil dry slightly between waterings so the roots stay healthy rather than waterlogged.",
+    "inatTaxonId": 48514,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "strawberry",
+    "latinName": "Fragaria × ananassa",
+    "commonNames": [
+      "Strawberry",
+      "Garden strawberry"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 40,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Shallow-rooted and quick to dry out, so keep the soil consistently and lightly moist, especially as the berries ripen. Water at the base rather than overhead to keep the fruit clean and free of rot.",
+    "inatTaxonId": 55366,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "mint",
+    "latinName": "Mentha spicata",
+    "commonNames": [
+      "Mint",
+      "Spearmint",
+      "Garden mint"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 40,
+    "bandHighPct": 45,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Vigorous and thirsty: it likes soil that stays reliably moist and will flag fast if it dries out. It spreads freely by runners, so a pot is the kindest way to keep it in bounds.",
+    "inatTaxonId": 62652,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "parsley",
+    "latinName": "Petroselinum crispum",
+    "commonNames": [
+      "Parsley",
+      "Curly parsley",
+      "Flat-leaf parsley"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 38,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Keep the soil evenly moist for tender, steady leaf growth, watering before it wilts. It is a biennial, so expect a strong first year and a run to seed in the second.",
+    "inatTaxonId": 78465,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "chives",
+    "latinName": "Allium schoenoprasum",
+    "commonNames": [
+      "Chives",
+      "Chive",
+      "Garden chives"
+    ],
+    "category": "herbVeg",
+    "bandLowPct": 35,
+    "bandHighPct": 45,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "Chives are part of the onion family, which is toxic to cats and dogs — keep clippings away from them.",
+    "careNotes": "Easy and forgiving: keep the soil lightly moist and snip the leaves often to keep fresh growth coming. The purple flowers are edible too; shear the clump back afterwards for a fresh flush of leaves.",
+    "inatTaxonId": 59254,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "gardenia",
+    "latinName": "Gardenia jasminoides",
+    "commonNames": [
+      "Gardenia",
+      "Cape jasmine"
+    ],
+    "category": "tropical",
+    "bandLowPct": 33,
+    "bandHighPct": 40,
+    "light": "fullSun",
+    "humidity": "high",
+    "toxicityNote": "Listed as mildly toxic to cats and dogs if the foliage or berries are eaten.",
+    "careNotes": "Demanding but worth it: it wants steady moisture, high humidity, warmth, and acidic soil, and sulks if any of those slip. Yellowing leaves often mean the soil is not acidic enough or the water is too hard.",
+    "inatTaxonId": 210990,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  },
+  {
+    "id": "hydrangea",
+    "latinName": "Hydrangea macrophylla",
+    "commonNames": [
+      "Hydrangea",
+      "Bigleaf hydrangea",
+      "Mophead hydrangea",
+      "Hortensia"
+    ],
+    "category": "moistureLover",
+    "bandLowPct": 45,
+    "bandHighPct": 50,
+    "light": "medium",
+    "humidity": "average",
+    "toxicityNote": "Leaves and buds contain compounds that can upset cats' and dogs' stomachs — worth keeping out of reach.",
+    "careNotes": "The name means 'water vessel' and it lives up to it — keep the soil consistently moist, especially through warm afternoons; it wilts theatrically when dry and recovers quickly after a deep drink. Morning sun with afternoon shade keeps the blooms happiest in hot climates.",
+    "inatTaxonId": 122034,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-18"
+    }
+  }
+]

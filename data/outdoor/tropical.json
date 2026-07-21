@@ -1,0 +1,325 @@
+[
+  {
+    "id": "alocasia-macrorrhizos",
+    "latinName": "Alocasia macrorrhizos",
+    "commonNames": [
+      "Giant elephant ear",
+      "Giant taro",
+      "Upright elephant ear"
+    ],
+    "category": "tropical",
+    "bandLowPct": 37,
+    "bandHighPct": 40,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "All parts are irritating raw and contain calcium oxalates — site it away from where children and pets browse, and wash your hands after handling the sap.",
+    "careNotes": "A bold landscape plant in mild-winter gardens, holding its huge paddle leaves upright toward the sky. Give it rich soil, plenty of water in warm weather, and shelter from drying wind; it takes full sun as long as the roots stay moist.",
+    "inatTaxonId": 126165,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "archontophoenix-cunninghamiana",
+    "latinName": "Archontophoenix cunninghamiana",
+    "commonNames": [
+      "King palm",
+      "Bangalow palm",
+      "Illawarra palm"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "high",
+    "toxicityNote": null,
+    "careNotes": "A lush subtropical palm that likes rich soil and steady moisture; keep the root zone evenly damp in heat and shelter young plants from harsh afternoon sun and drying wind. It resents going bone-dry.",
+    "inatTaxonId": 83634,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "camellia-japonica",
+    "latinName": "Camellia japonica",
+    "commonNames": [
+      "Camellia",
+      "Japanese camellia"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Give it dappled or morning light and slightly acidic soil that stays evenly moist: water before it dries out fully, and mulch to keep the shallow roots cool. Harsh afternoon sun can scorch the leaves.",
+    "inatTaxonId": 83056,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "cymbopogon-citratus",
+    "latinName": "Cymbopogon citratus",
+    "commonNames": [
+      "Lemongrass",
+      "West Indian lemongrass",
+      "Fever grass"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A tropical grass that thrives on warmth, full sun, and plenty of water through the growing season. Cut the stems to use the tender base, and in cooler winters lift a clump into a pot to keep it going.",
+    "inatTaxonId": 123728,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "cyrtomium-falcatum",
+    "latinName": "Cyrtomium falcatum",
+    "commonNames": [
+      "Holly fern",
+      "Japanese holly fern",
+      "Cyrtomium"
+    ],
+    "category": "tropical",
+    "bandLowPct": 33,
+    "bandHighPct": 39,
+    "light": "low",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Tough and leathery for a fern, with glossy, holly-like fronds that shrug off drier air and deep shade. In the garden it wants a shaded spot and a drink whenever the top of the soil dries, and it dislikes baking sun.",
+    "inatTaxonId": 76595,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "jasminum-polyanthum",
+    "latinName": "Jasminum polyanthum",
+    "commonNames": [
+      "Pink jasmine",
+      "Chinese jasmine"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 40,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Water when the top inch of soil dries and give it a trellis to twine through; it rewards a sunny spot with a cloud of sweet late-winter bloom. A hard prune right after flowering keeps this fast grower in bounds.",
+    "inatTaxonId": 342641,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "jasminum-sambac",
+    "latinName": "Jasminum sambac",
+    "commonNames": [
+      "Arabian jasmine",
+      "Sampaguita",
+      "Mogra"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "A heat-lover that likes steady moisture: water when the top of the soil begins to dry and keep it in a warm, sheltered, sunny spot. It flowers in flushes through the warm season, most fragrant in the evening.",
+    "inatTaxonId": 135425,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "mandevilla-sanderi",
+    "latinName": "Mandevilla sanderi",
+    "commonNames": [
+      "Mandevilla",
+      "Dipladenia",
+      "Rocktrumpet"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 40,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "Its milky sap can irritate skin and is best not eaten, so a quick hand-wash after pruning is sensible.",
+    "careNotes": "Loves warmth and sun: water when the top of the soil dries and feed lightly through summer for a steady parade of trumpet flowers. Bring it somewhere sheltered if a rare cold snap threatens.",
+    "inatTaxonId": 327733,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "passiflora-caerulea",
+    "latinName": "Passiflora caerulea",
+    "commonNames": [
+      "Blue passionflower",
+      "Passion vine",
+      "Bluecrown passionflower"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 40,
+    "light": "fullSun",
+    "humidity": "average",
+    "toxicityNote": "The leaves and unripe fruit are best not eaten, worth noting where children graze.",
+    "careNotes": "A fast, sun-loving climber: water when the top of the soil dries and give it wires or a trellis to grip. Trim in early spring to keep it neat and encourage fresh flowering growth.",
+    "inatTaxonId": 51454,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-bipinnatifidum",
+    "latinName": "Philodendron bipinnatifidum",
+    "commonNames": [
+      "Tree philodendron",
+      "Selloum",
+      "Lacy tree philodendron",
+      "Split-leaf philodendron"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "Contains calcium oxalate crystals — best kept where browsing pets and children can't chew the leaves.",
+    "careNotes": "A big, architectural plant that wants room and a good soak once the top few centimetres dry. Its deeply lobed leaves grow largest in bright light; outdoors give it a sheltered, part-sun spot with steady moisture.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-hope",
+    "latinName": "Philodendron 'Hope'",
+    "commonNames": [
+      "Hope philodendron",
+      "Hope selloum",
+      "Dwarf selloum"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "The sap contains calcium oxalate crystals, so wash your hands after pruning and keep it away from pets and children.",
+    "careNotes": "A more compact take on the tree philodendron with the same deeply cut leaves. Let the top few centimetres dry, then water thoroughly; it takes bright indirect light indoors or dappled shade in the garden.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "philodendron-xanadu",
+    "latinName": "Philodendron 'Xanadu'",
+    "commonNames": [
+      "Xanadu philodendron",
+      "Winterbourn philodendron"
+    ],
+    "category": "tropical",
+    "bandLowPct": 30,
+    "bandHighPct": 38,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": "The sap carries calcium oxalate crystals, so wear gloves when pruning and keep it clear of pets and children.",
+    "careNotes": "A compact, clumping philodendron that shrugs off the odd missed watering — let the top third of the pot dry, then water well. It is happy in bright, filtered light indoors or a sheltered, part-shade spot outside.",
+    "inatTaxonId": null,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  },
+  {
+    "id": "platycerium-bifurcatum",
+    "latinName": "Platycerium bifurcatum",
+    "commonNames": [
+      "Staghorn fern",
+      "Elkhorn fern",
+      "Platycerium"
+    ],
+    "category": "tropical",
+    "bandLowPct": 32,
+    "bandHighPct": 40,
+    "light": "bright",
+    "humidity": "average",
+    "toxicityNote": null,
+    "careNotes": "Usually grown mounted, it is watered by soaking the root ball and then letting it approach dryness before the next drink. Give it bright, indirect light and leave the papery shield fronds alone, even as they brown and clasp the mount.",
+    "inatTaxonId": 133619,
+    "plantingContext": "outdoor",
+    "provenance": {
+      "source": "original",
+      "sourceRef": null,
+      "license": "ODbL-1.0",
+      "curatedBy": "Loam",
+      "curatedAt": "2026-07-20"
+    }
+  }
+]
